@@ -1,0 +1,16 @@
+{
+  "name": "Rhino.class · Code Fauna",
+  "short_name": "Rhino.class",
+  "start_url": "/rhino-class/",
+  "scope": "/rhino-class/",
+  "display": "standalone",
+  "background_color": "#f5ecd7",
+  "theme_color": "#f5ecd7",
+  "icons": [
+    {
+      "src": "img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
