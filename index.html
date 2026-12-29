@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Gerado por scripts/gerar.py a partir de conteudo/. Não edite à mão. -->
+<title>Curso de Java grátis, do zero, em forma de jogo · Rhino.class</title>
+<meta name="description" content="Ementa de um jogo grátis para aprender Java do zero: 14 mundos de tipos, classes, objetos, coleções, exceções, streams, testes, threads e Spring Boot. Em desenho, em português e inglês.">
+<meta name="theme-color" content="#f5ecd7">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://yucavalcante.com/rhino-class/">
+<link rel="alternate" hreflang="pt-BR" href="https://yucavalcante.com/rhino-class/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Code Fauna">
+<meta property="og:title" content="Curso de Java grátis, do zero, em forma de jogo · Rhino.class">
+<meta property="og:description" content="Ementa de um jogo grátis para aprender Java do zero: 14 mundos de tipos, classes, objetos, coleções, exceções, streams, testes, threads e Spring Boot. Em desenho, em português e inglês.">
+<meta property="og:url" content="https://yucavalcante.com/rhino-class/">
+<meta property="og:image" content="https://yucavalcante.com/rhino-class/img/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Alegreya+Sans:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css?v=1">
+<link rel="stylesheet" href="css/tema.css?v=1">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Course",
+ "name": "Curso de Java grátis, do zero, em forma de jogo · Rhino.class",
+ "description": "Ementa de um jogo grátis para aprender Java do zero: 14 mundos de tipos, classes, objetos, coleções, exceções, streams, testes, threads e Spring Boot. Em desenho, em português e inglês.",
+ "url": "https://yucavalcante.com/rhino-class/",
+ "inLanguage": [
+  "pt-BR",
+  "en"
+ ],
+ "isAccessibleForFree": true,
+ "educationalLevel": "Iniciante",
+ "teaches": [
+  "Java",
+  "programação orientada a objetos",
+  "coleções e genéricos",
+  "exceções",
+  "streams",
+  "JUnit",
+  "concorrência",
+  "Spring Boot"
+ ],
+ "image": "https://yucavalcante.com/rhino-class/img/capa.png",
+ "provider": {
+  "@type": "Organization",
+  "name": "Code Fauna",
+  "url": "https://yucavalcante.com/code-fauna/"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Yury Cavalcante",
+  "url": "https://yucavalcante.com/"
+ },
+ "offers": {
+  "@type": "Offer",
+  "price": 0,
+  "priceCurrency": "BRL",
+  "category": "Free"
+ },
+ "syllabusSections": [
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 1: Pano",
+   "description": "Primeiro programa, variáveis, tipos básicos, texto, entrada e saída"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 2: Medida",
+   "description": "Operadores, divisão inteira, conversão, estouro e dinheiro com BigDecimal"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 3: Padrão",
+   "description": "Condições, switch, laços, vetores e comparação de textos"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 4: Canting",
+   "description": "Métodos, parâmetros, retorno, escopo e sobrecarga"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 5: Carimbo",
+   "description": "Classes, objetos, construtores, this, static, referências e null"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 6: Cera",
+   "description": "Encapsulamento, imutabilidade, records, equals e hashCode, pacotes"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 7: Família",
+   "description": "Interfaces, polimorfismo, herança, composição e tipos selados"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 8: Cestos",
+   "description": "Listas, conjuntos, mapas, genéricos e ordenação"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 9: Monção",
+   "description": "Exceções, rastro de execução, arquivos, recursos e Optional"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 10: Banhos",
+   "description": "Lambdas, streams, agrupamento e datas com java.time"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 11: Prova",
+   "description": "Testes com JUnit, depuração, Maven e Gradle, código antigo"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 12: Muitas mãos",
+   "description": "Threads, executores, threads virtuais, corrida e travas"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 13: Balcão",
+   "description": "JDBC, noção de JPA e Spring Boot: rotas, serviços e validação"
+  },
+  {
+   "@type": "Syllabus",
+   "name": "Mundo 14: Exposição",
+   "description": "Projeto final: um sistema em Java, do modelo à entrega"
+  }
+ ]
+}
+</script>
+</head>
+<body data-titulo-pt="Curso de Java grátis, do zero, em forma de jogo · Rhino.class" data-titulo-en="Free Java course from scratch, as a game · Rhino.class" class="lado-esquerda">
+<a class="skip" href="#principal"><span data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</span></a>
+
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna" data-aria-pt="Voltar para a Code Fauna" data-aria-en="Back to Code Fauna"><span aria-hidden="true">&lt;</span><span class="voltar-tx" aria-hidden="true"> Code Fauna</span></a>
+    <a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="32" height="32"><span>Rhino<b>.class</b></span></a>
+    <nav aria-label="Seções" data-aria-pt="Seções" data-aria-en="Sections"><a href="#jornada"><span data-pt="Jornada" data-en="Journey">Jornada</span></a><a href="#missao"><span data-pt="Missão" data-en="Mission">Missão</span></a><a href="#personagens"><span data-pt="Personagens" data-en="Characters">Personagens</span></a><a href="#projeto"><span data-pt="Projeto" data-en="Project">Projeto</span></a></nav>
+    <div class="ajustes">
+      <button type="button" class="ajuste" data-ajuste="movimento" aria-pressed="false" aria-label="Pausar animações" data-aria-pt="Pausar animações" data-aria-en="Pause animations"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-set-lang="pt" aria-pressed="true">PT</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+    </div>
+  </div>
+</header>
+
+<main id="principal">
+  <section class="cena" id="inicio" aria-labelledby="titulo">
+    <div class="cena-arte com-recorte" style="--cel-ar:698/752;--cel-l:206.30%;--cel-x:-106.30%;--cel-y:-7.98%"><svg viewBox="0 0 1440 860" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="cena-t" ><title id="cena-t">Pano de batique em azul-índigo: o rinoceronte-de-java Rhino segura com o lábio um carimbo de cobre; embaixo, a mesma estampa se repete em quadrados de cores diferentes, e a mais nova ainda tem só o risco de cera</title><image href="img/arte/cena.webp" width="1440" height="860" preserveAspectRatio="none"/></svg></div>
+    <div class="wrap cena-in">
+      <div class="hero-txt">
+        <p class="kicker"><a href="/code-fauna/">Code Fauna</a> / <span data-pt="Java e orientação a objetos" data-en="Java and object orientation">Java e orientação a objetos</span></p>
+        <h1 id="titulo" style="--letras:11">Rhino<span>.class</span></h1>
+        <p class="slogan" data-pt="Carimbe. Tinja. Entregue." data-en="Stamp it. Dye it. Ship it.">Carimbe. Tinja. Entregue.</p>
+        <p class="lead" data-pt="Num ateliê de batique, o mestre guardava todos os pedidos de cabeça e se aposentou. Com o rinoceronte Rhino, você escreve em Java o sistema que faz o ateliê funcionar sem depender da memória de ninguém." data-en="In a batik workshop, the old master kept every order in his head, and then he retired. With Rhino the rhinoceros, you write in Java the system that keeps the workshop running without relying on anyone’s memory.">Num ateliê de batique, o mestre guardava todos os pedidos de cabeça e se aposentou. Com o rinoceronte Rhino, você escreve em Java o sistema que faz o ateliê funcionar sem depender da memória de ninguém.</p>
+        <div class="hero-acoes">
+          <a class="btn primario" href="#jornada"><span data-pt="Ver a ementa" data-en="See the syllabus">Ver a ementa</span></a>
+          <a class="btn contorno" href="/coral-py/"><span data-pt="Enquanto isso, jogue o Coral.py" data-en="Meanwhile, play Coral.py">Enquanto isso, jogue o Coral.py</span></a>
+          <span class="status"><i aria-hidden="true"></i><span data-pt="Em desenho · jogo ainda não disponível" data-en="In design · game not available yet">Em desenho · jogo ainda não disponível</span></span>
+        </div>
+        <ul class="stats"><li><b>14</b><span data-pt="mundos" data-en="worlds">mundos</span></li><li><b>4</b><span data-pt="atos" data-en="acts">atos</span></li><li><b>PT/EN</b><span data-pt="bilíngue" data-en="bilingual">bilíngue</span></li><li><b>0</b><span data-pt="custo" data-en="cost">custo</span></li></ul>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="sobre" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V66 Q12 46 24 66 Q36 46 48 66 Q60 46 72 66 Q84 46 96 66 Q108 46 120 66 Q132 46 144 66 Q156 46 168 66 Q180 46 192 66 Q204 46 216 66 Q228 46 240 66 Q252 46 264 66 Q276 46 288 66 Q300 46 312 66 Q324 46 336 66 Q348 46 360 66 Q372 46 384 66 Q396 46 408 66 Q420 46 432 66 Q444 46 456 66 Q468 46 480 66 Q492 46 504 66 Q516 46 528 66 Q540 46 552 66 Q564 46 576 66 Q588 46 600 66 Q612 46 624 66 Q636 46 648 66 Q660 46 672 66 Q684 46 696 66 Q708 46 720 66 Q732 46 744 66 Q756 46 768 66 Q780 46 792 66 Q804 46 816 66 Q828 46 840 66 Q852 46 864 66 Q876 46 888 66 Q900 46 912 66 Q924 46 936 66 Q948 46 960 66 Q972 46 984 66 Q996 46 1008 66 Q1020 46 1032 66 Q1044 46 1056 66 Q1068 46 1080 66 Q1092 46 1104 66 Q1116 46 1128 66 Q1140 46 1152 66 Q1164 46 1176 66 Q1188 46 1200 66 Q1212 46 1224 66 Q1236 46 1248 66 Q1260 46 1272 66 Q1284 46 1296 66 Q1308 46 1320 66 Q1332 46 1344 66 Q1356 46 1368 66 Q1380 46 1392 66 Q1404 46 1416 66 Q1428 46 1440 66 V80Z"/></svg>
+    <div class="wrap sobre">
+      <div class="revela"><p class="rotulo" data-pt="Sobre o curso" data-en="About the course">Sobre o curso</p><p class="sobre-txt" data-pt="Rhino.class é um jogo para aprender Java. Começa numa etiqueta impressa na tela e termina num sistema pequeno, testado e organizado, como os que as empresas mantêm." data-en="Rhino.class is a game to learn Java. It starts with a label printed on the screen and ends with a small, tested, well-organized system, like the ones companies maintain.">Rhino.class é um jogo para aprender Java. Começa numa etiqueta impressa na tela e termina num sistema pequeno, testado e organizado, como os que as empresas mantêm.</p></div>
+      <dl class="revela">
+        <div><dt data-pt="Para quem é" data-en="Who it is for">Para quem é</dt><dd data-pt="Quem quer começar a programar por Java, estudantes de computação e quem já programa em Python ou JavaScript. Não há pré-requisito: um diagnóstico opcional deixa pular o que você já sabe." data-en="Anyone who wants to start programming with Java, computing students, and people who already code in Python or JavaScript. No prerequisites: an optional diagnostic lets you skip what you already know.">Quem quer começar a programar por Java, estudantes de computação e quem já programa em Python ou JavaScript. Não há pré-requisito: um diagnóstico opcional deixa pular o que você já sabe.</dd></div>
+        <div><dt data-pt="Lugar na coleção" data-en="Place in the collection">Lugar na coleção</dt><dd data-pt="Trilha sugerida: Programação. Prepara para Ant.api (back-end) e Heron.arch (arquitetura), e combina com Gecko.test." data-en="Suggested track: Programming. It prepares you for Ant.api (back end) and Heron.arch (architecture), and pairs with Gecko.test.">Trilha sugerida: Programação. Prepara para Ant.api (back-end) e Heron.arch (arquitetura), e combina com Gecko.test.</dd></div>
+        <div><dt data-pt="Situação" data-en="Status">Situação</dt><dd data-pt="Próxima leva da Code Fauna, ainda sem número" data-en="Next batch of Code Fauna, no number yet">Próxima leva da Code Fauna, ainda sem número</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="jornada" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V66 Q12 46 24 66 Q36 46 48 66 Q60 46 72 66 Q84 46 96 66 Q108 46 120 66 Q132 46 144 66 Q156 46 168 66 Q180 46 192 66 Q204 46 216 66 Q228 46 240 66 Q252 46 264 66 Q276 46 288 66 Q300 46 312 66 Q324 46 336 66 Q348 46 360 66 Q372 46 384 66 Q396 46 408 66 Q420 46 432 66 Q444 46 456 66 Q468 46 480 66 Q492 46 504 66 Q516 46 528 66 Q540 46 552 66 Q564 46 576 66 Q588 46 600 66 Q612 46 624 66 Q636 46 648 66 Q660 46 672 66 Q684 46 696 66 Q708 46 720 66 Q732 46 744 66 Q756 46 768 66 Q780 46 792 66 Q804 46 816 66 Q828 46 840 66 Q852 46 864 66 Q876 46 888 66 Q900 46 912 66 Q924 46 936 66 Q948 46 960 66 Q972 46 984 66 Q996 46 1008 66 Q1020 46 1032 66 Q1044 46 1056 66 Q1068 46 1080 66 Q1092 46 1104 66 Q1116 46 1128 66 Q1140 46 1152 66 Q1164 46 1176 66 Q1188 46 1200 66 Q1212 46 1224 66 Q1236 46 1248 66 Q1260 46 1272 66 Q1284 46 1296 66 Q1308 46 1320 66 Q1332 46 1344 66 Q1356 46 1368 66 Q1380 46 1392 66 Q1404 46 1416 66 Q1428 46 1440 66 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="A jornada · ementa" data-en="The journey · syllabus">A jornada · ementa</span></small><span data-pt="Um pano só, quatro banhos e catorze estampas" data-en="One cloth, four baths and fourteen prints">Um pano só, quatro banhos e catorze estampas</span></h2>
+      <p class="intro" data-pt="O mesmo sistema do ateliê atravessa os 14 mundos e cresce com você. O pano também: começa cru, só com o risco, e ganha uma cor a cada ato." data-en="The same workshop system runs through all 14 worlds and grows with you. So does the cloth: it starts raw, with only the outline, and gains a color in each act.">O mesmo sistema do ateliê atravessa os 14 mundos e cresce com você. O pano também: começa cru, só com o risco, e ganha uma cor a cada ato.</p>
+      <p class="intro dica" data-pt="São 14 mundos em 4 atos. Toque numa estampa para ver a missão e o que você sai sabendo." data-en="14 worlds in 4 acts. Tap a print to see its mission and what you’ll be able to do.">São 14 mundos em 4 atos. Toque numa estampa para ver a missão e o que você sai sabendo.</p>
+
+      <div class="mapa com-lugares placa-embaixo mapa-celular" data-mapa>
+        <div class="mapa-palco" style="--ar:1112/872;--ar-cel:390/1564">
+          <div class="mapa-arte" aria-hidden="true"><svg viewBox="0 0 1112 872" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa.webp" width="1112" height="872" preserveAspectRatio="none"/></svg></div>
+          <div class="mapa-arte mapa-arte-cel" aria-hidden="true"><svg viewBox="0 0 390 1564" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/mapa-celular.webp" width="390" height="1564" preserveAspectRatio="none"/></svg></div>
+          <svg class="trilha" viewBox="0 0 1112 872" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="t-base" d="M0 0"/><path class="t-luz" d="M0 0" pathLength="1"/></svg>
+          <ul class="atos-rot" aria-hidden="true"><li class="ato-rot" style="--x:10.97%;--y:13.99%;--cx:50.00%;--cy:2.43%"><b><span data-pt="Ato 1" data-en="Act 1">Ato 1</span></b><span class="ato-nome" data-pt="Linha" data-en="Line">Linha</span></li><li class="ato-rot" style="--x:10.97%;--y:38.30%;--cx:50.00%;--cy:27.24%"><b><span data-pt="Ato 2" data-en="Act 2">Ato 2</span></b><span class="ato-nome" data-pt="Carimbo" data-en="Stamp">Carimbo</span></li><li class="ato-rot" style="--x:10.97%;--y:62.61%;--cx:50.00%;--cy:52.05%"><b><span data-pt="Ato 3" data-en="Act 3">Ato 3</span></b><span class="ato-nome" data-pt="Tinta" data-en="Dye">Tinta</span></li><li class="ato-rot" style="--x:10.97%;--y:86.93%;--cx:50.00%;--cy:76.85%"><b><span data-pt="Ato 4" data-en="Act 4">Ato 4</span></b><span class="ato-nome" data-pt="Oficina" data-en="Workshop">Oficina</span></li></ul>
+          <ol class="nos" aria-label="Mundos" data-aria-pt="Mundos" data-aria-en="Worlds">
+          <li class="no-li" data-ato="1" style="--x:28.96%;--y:12.61%;--i:0;--cx:27.69%;--cy:8.44%">
+            <p class="no-ato"><span data-pt="Ato 1 · Linha" data-en="Act 1 · Line">Ato 1 · Linha</span></p>
+            <button type="button" class="no" data-mundo="1" aria-controls="placa" aria-pressed="true">
+              <span class="no-n" aria-hidden="true">01</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-01.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 1: " data-en="World 1: ">Mundo 1: </span></span><span data-pt="Pano" data-en="Cloth">Pano</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:48.56%;--y:14.22%;--i:1;--cx:72.31%;--cy:8.44%">
+            
+            <button type="button" class="no" data-mundo="2" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">02</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-02.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 2: " data-en="World 2: ">Mundo 2: </span></span><span data-pt="Medida" data-en="Measure">Medida</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:68.17%;--y:12.61%;--i:2;--cx:27.69%;--cy:18.67%">
+            
+            <button type="button" class="no" data-mundo="3" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">03</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-03.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 3: " data-en="World 3: ">Mundo 3: </span></span><span data-pt="Padrão" data-en="Pattern">Padrão</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="1" style="--x:87.77%;--y:14.22%;--i:3;--cx:72.31%;--cy:18.67%">
+            
+            <button type="button" class="no" data-mundo="4" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">04</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-04.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 4: " data-en="World 4: ">Mundo 4: </span></span><span data-pt="Canting" data-en="Canting">Canting</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:33.27%;--y:36.93%;--i:4;--cx:27.69%;--cy:33.25%">
+            <p class="no-ato"><span data-pt="Ato 2 · Carimbo" data-en="Act 2 · Stamp">Ato 2 · Carimbo</span></p>
+            <button type="button" class="no" data-mundo="5" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">05</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-05.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 5: " data-en="World 5: ">Mundo 5: </span></span><span data-pt="Carimbo" data-en="Stamp">Carimbo</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:57.55%;--y:38.53%;--i:5;--cx:72.31%;--cy:33.25%">
+            
+            <button type="button" class="no" data-mundo="6" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">06</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-06.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 6: " data-en="World 6: ">Mundo 6: </span></span><span data-pt="Cera" data-en="Wax">Cera</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="2" style="--x:81.83%;--y:36.93%;--i:6;--cx:50.00%;--cy:43.48%">
+            
+            <button type="button" class="no" data-mundo="7" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">07</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-07.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 7: " data-en="World 7: ">Mundo 7: </span></span><span data-pt="Família" data-en="Family">Família</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:28.96%;--y:61.24%;--i:7;--cx:27.69%;--cy:58.06%">
+            <p class="no-ato"><span data-pt="Ato 3 · Tinta" data-en="Act 3 · Dye">Ato 3 · Tinta</span></p>
+            <button type="button" class="no" data-mundo="8" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">08</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-08.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 8: " data-en="World 8: ">Mundo 8: </span></span><span data-pt="Cestos" data-en="Baskets">Cestos</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:48.56%;--y:62.84%;--i:8;--cx:72.31%;--cy:58.06%">
+            
+            <button type="button" class="no" data-mundo="9" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">09</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-09.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 9: " data-en="World 9: ">Mundo 9: </span></span><span data-pt="Monção" data-en="Monsoon">Monção</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:68.17%;--y:61.24%;--i:9;--cx:27.69%;--cy:68.29%">
+            
+            <button type="button" class="no" data-mundo="10" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">10</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-10.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 10: " data-en="World 10: ">Mundo 10: </span></span><span data-pt="Banhos" data-en="Baths">Banhos</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="3" style="--x:87.77%;--y:62.84%;--i:10;--cx:72.31%;--cy:68.29%">
+            
+            <button type="button" class="no" data-mundo="11" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">11</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-11.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 11: " data-en="World 11: ">Mundo 11: </span></span><span data-pt="Prova" data-en="Proof">Prova</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:33.27%;--y:85.55%;--i:11;--cx:27.69%;--cy:82.86%">
+            <p class="no-ato"><span data-pt="Ato 4 · Oficina" data-en="Act 4 · Workshop">Ato 4 · Oficina</span></p>
+            <button type="button" class="no" data-mundo="12" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">12</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-12.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 12: " data-en="World 12: ">Mundo 12: </span></span><span data-pt="Muitas mãos" data-en="Many Hands">Muitas mãos</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:57.55%;--y:87.16%;--i:12;--cx:72.31%;--cy:82.86%">
+            
+            <button type="button" class="no" data-mundo="13" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">13</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-13.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 13: " data-en="World 13: ">Mundo 13: </span></span><span data-pt="Balcão" data-en="Counter">Balcão</span></span>
+            </button>
+          </li>
+          <li class="no-li" data-ato="4" style="--x:81.83%;--y:85.55%;--i:13;--cx:50.00%;--cy:93.09%">
+            
+            <button type="button" class="no" data-mundo="14" aria-controls="placa" aria-pressed="false">
+              <span class="no-n" aria-hidden="true">14</span><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" class="lugar"><image href="img/arte/lugar-14.webp" width="120" height="120"/></svg>
+              <span class="no-nome"><span class="sr"><span data-pt="Mundo 14: " data-en="World 14: ">Mundo 14: </span></span><span data-pt="Exposição" data-en="Exhibition">Exposição</span></span>
+            </button>
+          </li>
+          </ol>
+        </div>
+        <div class="placa" id="placa" aria-live="polite">
+          <div class="placa-guia" aria-hidden="true"><div class="guia"><svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="720" height="420" preserveAspectRatio="none"/></svg></div><p class="balao"><span data-balao>01</span> / 14</p></div>
+          
+          <article class="m-det" id="mundo-01" data-mundo="1" aria-labelledby="mt-1">
+            <p class="m-ato"><span data-pt="Ato 1 · Linha" data-en="Act 1 · Line">Ato 1 · Linha</span></p>
+            <h3 id="mt-1"><span class="m-num"><span data-pt="Mundo 01" data-en="World 01">Mundo 01</span></span> <span data-pt="Pano" data-en="Cloth">Pano</span></h3>
+            <p class="m-comp" data-pt="Primeiro programa, variáveis, tipos básicos, texto, entrada e saída" data-en="First program, variables, basic types, text, input and output">Primeiro programa, variáveis, tipos básicos, texto, entrada e saída</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Imprimir a etiqueta do primeiro pano, com cliente, tecido e metragem." data-en="Print the label of the first cloth, with customer, fabric and length.">Imprimir a etiqueta do primeiro pano, com cliente, tecido e metragem.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Compilar, executar e separar erro de compilação de erro de execução." data-en="Compile, run and tell a compile error from a runtime error.">Compilar, executar e separar erro de compilação de erro de execução.</span></p>
+          </article>
+          <article class="m-det" id="mundo-02" data-mundo="2" aria-labelledby="mt-2">
+            <p class="m-ato"><span data-pt="Ato 1 · Linha" data-en="Act 1 · Line">Ato 1 · Linha</span></p>
+            <h3 id="mt-2"><span class="m-num"><span data-pt="Mundo 02" data-en="World 02">Mundo 02</span></span> <span data-pt="Medida" data-en="Measure">Medida</span></h3>
+            <p class="m-comp" data-pt="Operadores, divisão inteira, conversão, estouro e dinheiro com BigDecimal" data-en="Operators, integer division, conversion, overflow and money with BigDecimal">Operadores, divisão inteira, conversão, estouro e dinheiro com BigDecimal</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Descobrir por que a conta do ateliê perde centavos e meio metro de tecido." data-en="Find out why the workshop’s math loses cents and half a meter of fabric.">Descobrir por que a conta do ateliê perde centavos e meio metro de tecido.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Escolher e justificar o tipo certo para medida, contagem e dinheiro." data-en="Choose and justify the right type for measures, counts and money.">Escolher e justificar o tipo certo para medida, contagem e dinheiro.</span></p>
+          </article>
+          <article class="m-det" id="mundo-03" data-mundo="3" aria-labelledby="mt-3">
+            <p class="m-ato"><span data-pt="Ato 1 · Linha" data-en="Act 1 · Line">Ato 1 · Linha</span></p>
+            <h3 id="mt-3"><span class="m-num"><span data-pt="Mundo 03" data-en="World 03">Mundo 03</span></span> <span data-pt="Padrão" data-en="Pattern">Padrão</span></h3>
+            <p class="m-comp" data-pt="Condições, switch, laços, vetores e comparação de textos" data-en="Conditions, switch, loops, arrays and text comparison">Condições, switch, laços, vetores e comparação de textos</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Gerar a sequência de motivos de uma barra e parar no tamanho certo." data-en="Generate the sequence of motifs along a border and stop at the right size.">Gerar a sequência de motivos de uma barra e parar no tamanho certo.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Acertar o primeiro e o último item e comparar textos pelo conteúdo." data-en="Get the first and last item right and compare text by content.">Acertar o primeiro e o último item e comparar textos pelo conteúdo.</span></p>
+          </article>
+          <article class="m-det" id="mundo-04" data-mundo="4" aria-labelledby="mt-4">
+            <p class="m-ato"><span data-pt="Ato 1 · Linha" data-en="Act 1 · Line">Ato 1 · Linha</span></p>
+            <h3 id="mt-4"><span class="m-num"><span data-pt="Mundo 04" data-en="World 04">Mundo 04</span></span> <span data-pt="Canting" data-en="Canting">Canting</span></h3>
+            <p class="m-comp" data-pt="Métodos, parâmetros, retorno, escopo e sobrecarga" data-en="Methods, parameters, return values, scope and overloading">Métodos, parâmetros, retorno, escopo e sobrecarga</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Dividir um programa longo em gestos pequenos. O canting é a caneta de cera do batique." data-en="Split a long program into small gestures. The canting is the wax pen used in batik.">Dividir um programa longo em gestos pequenos. O canting é a caneta de cera do batique.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Escrever métodos sem repetição e prever o que eles mudam nos objetos." data-en="Write methods without repetition and predict what they change in objects.">Escrever métodos sem repetição e prever o que eles mudam nos objetos.</span></p>
+          </article>
+          <article class="m-det" id="mundo-05" data-mundo="5" aria-labelledby="mt-5">
+            <p class="m-ato"><span data-pt="Ato 2 · Carimbo" data-en="Act 2 · Stamp">Ato 2 · Carimbo</span></p>
+            <h3 id="mt-5"><span class="m-num"><span data-pt="Mundo 05" data-en="World 05">Mundo 05</span></span> <span data-pt="Carimbo" data-en="Stamp">Carimbo</span></h3>
+            <p class="m-comp" data-pt="Classes, objetos, construtores, this, static, referências e null" data-en="Classes, objects, constructors, this, static, references and null">Classes, objetos, construtores, this, static, referências e null</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Forjar o carimbo Pedido e estampar vários pedidos independentes." data-en="Forge the Order stamp and print several independent orders.">Forjar o carimbo Pedido e estampar vários pedidos independentes.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Distinguir classe, objeto e referência, sem que um pedido vaze para outro." data-en="Tell class, object and reference apart, with no order leaking into another.">Distinguir classe, objeto e referência, sem que um pedido vaze para outro.</span></p>
+          </article>
+          <article class="m-det" id="mundo-06" data-mundo="6" aria-labelledby="mt-6">
+            <p class="m-ato"><span data-pt="Ato 2 · Carimbo" data-en="Act 2 · Stamp">Ato 2 · Carimbo</span></p>
+            <h3 id="mt-6"><span class="m-num"><span data-pt="Mundo 06" data-en="World 06">Mundo 06</span></span> <span data-pt="Cera" data-en="Wax">Cera</span></h3>
+            <p class="m-comp" data-pt="Encapsulamento, imutabilidade, records, equals e hashCode, pacotes" data-en="Encapsulation, immutability, records, equals and hashCode, packages">Encapsulamento, imutabilidade, records, equals e hashCode, pacotes</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Impedir que um pedido aceite metragem negativa ou mude depois de confirmado." data-en="Keep an order from accepting a negative length or changing after it is confirmed.">Impedir que um pedido aceite metragem negativa ou mude depois de confirmado.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Tornar o estado inválido impossível e copiar o que precisa ser protegido." data-en="Make invalid state impossible and copy what needs protection.">Tornar o estado inválido impossível e copiar o que precisa ser protegido.</span></p>
+          </article>
+          <article class="m-det" id="mundo-07" data-mundo="7" aria-labelledby="mt-7">
+            <p class="m-ato"><span data-pt="Ato 2 · Carimbo" data-en="Act 2 · Stamp">Ato 2 · Carimbo</span></p>
+            <h3 id="mt-7"><span class="m-num"><span data-pt="Mundo 07" data-en="World 07">Mundo 07</span></span> <span data-pt="Família" data-en="Family">Família</span></h3>
+            <p class="m-comp" data-pt="Interfaces, polimorfismo, herança, composição e tipos selados" data-en="Interfaces, polymorphism, inheritance, composition and sealed types">Interfaces, polimorfismo, herança, composição e tipos selados</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Atender tecidos diferentes sem espalhar condições pelo sistema." data-en="Handle different fabrics without scattering conditions across the system.">Atender tecidos diferentes sem espalhar condições pelo sistema.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Acrescentar um tipo novo mexendo em um lugar só." data-en="Add a new type by changing a single place.">Acrescentar um tipo novo mexendo em um lugar só.</span></p>
+          </article>
+          <article class="m-det" id="mundo-08" data-mundo="8" aria-labelledby="mt-8">
+            <p class="m-ato"><span data-pt="Ato 3 · Tinta" data-en="Act 3 · Dye">Ato 3 · Tinta</span></p>
+            <h3 id="mt-8"><span class="m-num"><span data-pt="Mundo 08" data-en="World 08">Mundo 08</span></span> <span data-pt="Cestos" data-en="Baskets">Cestos</span></h3>
+            <p class="m-comp" data-pt="Listas, conjuntos, mapas, genéricos e ordenação" data-en="Lists, sets, maps, generics and sorting">Listas, conjuntos, mapas, genéricos e ordenação</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Organizar pedidos, estoque de cores e clientes sem repetição." data-en="Organize orders, color stock and customers without duplicates.">Organizar pedidos, estoque de cores e clientes sem repetição.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Escolher a coleção pela operação que você precisa fazer." data-en="Pick the collection by the operation you need.">Escolher a coleção pela operação que você precisa fazer.</span></p>
+          </article>
+          <article class="m-det" id="mundo-09" data-mundo="9" aria-labelledby="mt-9">
+            <p class="m-ato"><span data-pt="Ato 3 · Tinta" data-en="Act 3 · Dye">Ato 3 · Tinta</span></p>
+            <h3 id="mt-9"><span class="m-num"><span data-pt="Mundo 09" data-en="World 09">Mundo 09</span></span> <span data-pt="Monção" data-en="Monsoon">Monção</span></h3>
+            <p class="m-comp" data-pt="Exceções, rastro de execução, arquivos, recursos e Optional" data-en="Exceptions, stack traces, files, resources and Optional">Exceções, rastro de execução, arquivos, recursos e Optional</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Ler uma lista de pedidos molhada pela chuva, com linhas incompletas." data-en="Read an order list soaked by the rain, with incomplete lines.">Ler uma lista de pedidos molhada pela chuva, com linhas incompletas.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Aproveitar as linhas boas e relatar as ruins, sem esconder falha." data-en="Keep the good lines and report the bad ones, hiding no failure.">Aproveitar as linhas boas e relatar as ruins, sem esconder falha.</span></p>
+          </article>
+          <article class="m-det" id="mundo-10" data-mundo="10" aria-labelledby="mt-10">
+            <p class="m-ato"><span data-pt="Ato 3 · Tinta" data-en="Act 3 · Dye">Ato 3 · Tinta</span></p>
+            <h3 id="mt-10"><span class="m-num"><span data-pt="Mundo 10" data-en="World 10">Mundo 10</span></span> <span data-pt="Banhos" data-en="Baths">Banhos</span></h3>
+            <p class="m-comp" data-pt="Lambdas, streams, agrupamento e datas com java.time" data-en="Lambdas, streams, grouping and dates with java.time">Lambdas, streams, agrupamento e datas com java.time</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Montar o relatório da semana com filtros, transformações e somas." data-en="Build the weekly report with filters, transformations and sums.">Montar o relatório da semana com filtros, transformações e somas.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Escrever uma transformação legível e saber quando o laço comum é melhor." data-en="Write a readable pipeline and know when a plain loop is better.">Escrever uma transformação legível e saber quando o laço comum é melhor.</span></p>
+          </article>
+          <article class="m-det" id="mundo-11" data-mundo="11" aria-labelledby="mt-11">
+            <p class="m-ato"><span data-pt="Ato 3 · Tinta" data-en="Act 3 · Dye">Ato 3 · Tinta</span></p>
+            <h3 id="mt-11"><span class="m-num"><span data-pt="Mundo 11" data-en="World 11">Mundo 11</span></span> <span data-pt="Prova" data-en="Proof">Prova</span></h3>
+            <p class="m-comp" data-pt="Testes com JUnit, depuração, Maven e Gradle, código antigo" data-en="JUnit tests, debugging, Maven and Gradle, legacy code">Testes com JUnit, depuração, Maven e Gradle, código antigo</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Assumir um módulo em Java 8, protegê-lo com testes e modernizar um trecho." data-en="Take over a Java 8 module, protect it with tests and modernize one part.">Assumir um módulo em Java 8, protegê-lo com testes e modernizar um trecho.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Mudar código dos outros e provar que ele continua funcionando." data-en="Change other people’s code and prove it still works.">Mudar código dos outros e provar que ele continua funcionando.</span></p>
+          </article>
+          <article class="m-det" id="mundo-12" data-mundo="12" aria-labelledby="mt-12">
+            <p class="m-ato"><span data-pt="Ato 4 · Oficina" data-en="Act 4 · Workshop">Ato 4 · Oficina</span></p>
+            <h3 id="mt-12"><span class="m-num"><span data-pt="Mundo 12" data-en="World 12">Mundo 12</span></span> <span data-pt="Muitas mãos" data-en="Many Hands">Muitas mãos</span></h3>
+            <p class="m-comp" data-pt="Threads, executores, threads virtuais, corrida e travas" data-en="Threads, executors, virtual threads, races and locks">Threads, executores, threads virtuais, corrida e travas</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Descobrir por que dois ajudantes gastaram a mesma lata de tinta." data-en="Find out why two helpers used up the same can of dye.">Descobrir por que dois ajudantes gastaram a mesma lata de tinta.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Explicar uma condição de corrida e corrigi-la sem depender da sorte." data-en="Explain a race condition and fix it without relying on luck.">Explicar uma condição de corrida e corrigi-la sem depender da sorte.</span></p>
+          </article>
+          <article class="m-det" id="mundo-13" data-mundo="13" aria-labelledby="mt-13">
+            <p class="m-ato"><span data-pt="Ato 4 · Oficina" data-en="Act 4 · Workshop">Ato 4 · Oficina</span></p>
+            <h3 id="mt-13"><span class="m-num"><span data-pt="Mundo 13" data-en="World 13">Mundo 13</span></span> <span data-pt="Balcão" data-en="Counter">Balcão</span></h3>
+            <p class="m-comp" data-pt="JDBC, noção de JPA e Spring Boot: rotas, serviços e validação" data-en="JDBC, a taste of JPA and Spring Boot: routes, services and validation">JDBC, noção de JPA e Spring Boot: rotas, serviços e validação</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Abrir o balcão do ateliê para receber pedidos pela rede, em ambiente simulado." data-en="Open the workshop counter to take orders over the network, in a simulated environment.">Abrir o balcão do ateliê para receber pedidos pela rede, em ambiente simulado.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Explicar o caminho do pedido, da entrada até o banco de dados." data-en="Explain an order’s path from the entrance to the database.">Explicar o caminho do pedido, da entrada até o banco de dados.</span></p>
+          </article>
+          <article class="m-det" id="mundo-14" data-mundo="14" aria-labelledby="mt-14">
+            <p class="m-ato"><span data-pt="Ato 4 · Oficina" data-en="Act 4 · Workshop">Ato 4 · Oficina</span></p>
+            <h3 id="mt-14"><span class="m-num"><span data-pt="Mundo 14" data-en="World 14">Mundo 14</span></span> <span data-pt="Exposição" data-en="Exhibition">Exposição</span></h3>
+            <p class="m-comp" data-pt="Projeto final: um sistema em Java, do modelo à entrega" data-en="Final project: a Java system, from model to delivery">Projeto final: um sistema em Java, do modelo à entrega</p>
+            <p class="m-bloco"><b><span data-pt="Missão prática" data-en="Hands-on mission">Missão prática</span></b><span data-pt="Entregar o sistema de uma encomenda e atender uma mudança de última hora." data-en="Deliver the system for a commission and handle a last-minute change.">Entregar o sistema de uma encomenda e atender uma mudança de última hora.</span></p>
+            <p class="m-bloco"><b><span data-pt="Você sai sabendo" data-en="You’ll be able to">Você sai sabendo</span></b><span data-pt="Entregar código testado, documentado e defendido por você." data-en="Deliver code that is tested, documented and defended by you.">Entregar código testado, documentado e defendido por você.</span></p>
+          </article>
+          <div class="placa-nav">
+            <button type="button" class="btn" data-passo="-1"><span data-pt="← Anterior" data-en="← Previous">← Anterior</span></button>
+            <button type="button" class="btn primario" data-passo="1"><span data-pt="Próximo →" data-en="Next →">Próximo →</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="missao" class="faixa f2">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V66 Q12 46 24 66 Q36 46 48 66 Q60 46 72 66 Q84 46 96 66 Q108 46 120 66 Q132 46 144 66 Q156 46 168 66 Q180 46 192 66 Q204 46 216 66 Q228 46 240 66 Q252 46 264 66 Q276 46 288 66 Q300 46 312 66 Q324 46 336 66 Q348 46 360 66 Q372 46 384 66 Q396 46 408 66 Q420 46 432 66 Q444 46 456 66 Q468 46 480 66 Q492 46 504 66 Q516 46 528 66 Q540 46 552 66 Q564 46 576 66 Q588 46 600 66 Q612 46 624 66 Q636 46 648 66 Q660 46 672 66 Q684 46 696 66 Q708 46 720 66 Q732 46 744 66 Q756 46 768 66 Q780 46 792 66 Q804 46 816 66 Q828 46 840 66 Q852 46 864 66 Q876 46 888 66 Q900 46 912 66 Q924 46 936 66 Q948 46 960 66 Q972 46 984 66 Q996 46 1008 66 Q1020 46 1032 66 Q1044 46 1056 66 Q1068 46 1080 66 Q1092 46 1104 66 Q1116 46 1128 66 Q1140 46 1152 66 Q1164 46 1176 66 Q1188 46 1200 66 Q1212 46 1224 66 Q1236 46 1248 66 Q1260 46 1272 66 Q1284 46 1296 66 Q1308 46 1320 66 Q1332 46 1344 66 Q1356 46 1368 66 Q1380 46 1392 66 Q1404 46 1416 66 Q1428 46 1440 66 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Ciclo de jogo" data-en="Game loop">Ciclo de jogo</span></small><span data-pt="Como funciona uma missão" data-en="How a mission works">Como funciona uma missão</span></h2>
+      <div class="ciclo-wrap"><svg class="ciclo-linha" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M10.0 30 30.0 70 50.0 30 70.0 70 90.0 30"/></svg><ol class="ciclo" style="--passos:5"><li class="revela"><span class="c-n">01</span><b data-pt="Ler" data-en="Read">Ler</b><span data-pt="O pedido do cliente e o estado do sistema." data-en="The customer’s order and the state of the system.">O pedido do cliente e o estado do sistema.</span></li><li class="revela"><span class="c-n">02</span><b data-pt="Prever" data-en="Predict">Prever</b><span data-pt="O que o programa fará, e se ele compila." data-en="What the program will do, and whether it compiles.">O que o programa fará, e se ele compila.</span></li><li class="revela"><span class="c-n">03</span><b data-pt="Escrever" data-en="Write">Escrever</b><span data-pt="Uma parte pequena do código de cada vez." data-en="One small piece of code at a time.">Uma parte pequena do código de cada vez.</span></li><li class="revela"><span class="c-n">04</span><b data-pt="Executar" data-en="Run">Executar</b><span data-pt="Compilar, ler a mensagem e achar a causa." data-en="Compile, read the message and find the cause.">Compilar, ler a mensagem e achar a causa.</span></li><li class="revela"><span class="c-n">05</span><b data-pt="Provar" data-en="Prove">Provar</b><span data-pt="Testar, explicar e resolver um caso diferente." data-en="Test, explain and solve a different case.">Testar, explicar e resolver um caso diferente.</span></li></ol></div>
+
+      <div class="pg pg-rodadas" id="jogar" data-pergunta="rodadas">
+        <div class="pg-topo">
+          <p class="demo-tag"><span data-pt="Experimente uma missão" data-en="Try a mission">Experimente uma missão</span></p>
+          <h3 data-pt="O pedido que mudou sozinho" data-en="The order that changed by itself">O pedido que mudou sozinho</h3>
+          <p class="pg-convite" data-pt="A Vila do Rio pediu um pano índigo e creme. A etiqueta saiu com vermelho, e ninguém mexeu no pedido. Descubra o que houve." data-en="River Village ordered an indigo and cream cloth. The label came out with red in it, and nobody touched the order. Find out what happened.">A Vila do Rio pediu um pano índigo e creme. A etiqueta saiu com vermelho, e ninguém mexeu no pedido. Descubra o que houve.</p>
+        </div>
+        <div class="pg-fala"><div class="pg-guia" aria-hidden="true"><svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="720" height="420" preserveAspectRatio="none"/></svg></div><div class="pg-balao"><div role="status" data-certo-pt="Boa! Olhe a bancada." data-certo-en="Nice! Look at the bench." data-errado-pt="Ainda não. Leia o motivo e tente outra." data-errado-en="Not yet. Read why and try another." data-acabou-pt="Pronto: nenhum pedido muda sozinho." data-acabou-en="Done: no order changes by itself."><p data-fala><span data-pt="Antes de rodar, diga o que você espera ver." data-en="Before running it, say what you expect to see.">Antes de rodar, diga o que você espera ver.</span></p><p class="so-leitor" data-fala-motivo><span data-pt="" data-en=""></span></p></div></div></div>
+        <div class="pg-rodada" data-rodada="1">
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Bancada do ateliê" data-en="Workshop bench">Bancada do ateliê</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/algodao.webp" width="360" height="300" preserveAspectRatio="none"/><text x="18" y="54" data-pt="var cores = new ArrayList&lt;>(" data-en="var colors = new ArrayList&lt;>(" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">var cores = new ArrayList&lt;>(</text><text x="18" y="82" data-pt="  List.of(&quot;índigo&quot;, &quot;creme&quot;));" data-en="  List.of(&quot;indigo&quot;, &quot;cream&quot;));" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">  List.of(&quot;índigo&quot;, &quot;creme&quot;));</text><text x="18" y="110" data-pt="" data-en="" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve"></text><text x="18" y="138" data-pt="var rio = new Pedido(&quot;Rio&quot;, cores);" data-en="var river = new Order(&quot;River&quot;, colors);" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">var rio = new Pedido(&quot;Rio&quot;, cores);</text><text x="18" y="166" data-pt="cores.add(&quot;vermelho&quot;);" data-en="colors.add(&quot;red&quot;);" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="14.2" fill="#231f2a" xml:space="preserve">cores.add(&quot;vermelho&quot;);</text><text x="18" y="194" data-pt="var mangue =" data-en="var mangrove =" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">var mangue =</text><text x="18" y="222" data-pt="  new Pedido(&quot;Mangue&quot;, cores);" data-en="  new Order(&quot;Mangrove&quot;, colors);" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">  new Pedido(&quot;Mangue&quot;, cores);</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/algodao.webp" width="360" height="300" preserveAspectRatio="none"/><path d="M16 66h104l14 17l-14 17h-104z" fill="#1f2f5a"/><circle cx="121" cy="83" r="3.4" fill="#f2e4bd"/><text x="28" y="88" data-pt="Rio" data-en="River" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#fff" >Rio</text><path d="M16 176h104l14 17l-14 17h-104z" fill="#1f2f5a"/><circle cx="121" cy="193" r="3.4" fill="#f2e4bd"/><text x="28" y="198" data-pt="Mangue" data-en="Mangrove" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#fff" >Mangue</text><path d="M134 83C170.0 83 170.0 124 196 124" fill="none" stroke="#a8402c" stroke-width="3.4"/><path d="M206 124l-13 -7v14z" fill="#a8402c"/><path d="M134 193C170.0 193 170.0 156 196 156" fill="none" stroke="#a8402c" stroke-width="3.4"/><path d="M206 156l-13 -7v14z" fill="#a8402c"/><rect x="206" y="78" width="134" height="124" fill="#fffaf0" stroke="#231f2a" stroke-width="2.4"/><text x="218" y="100" data-pt="lista de cores" data-en="color list" text-anchor="start" font-family="inherit" font-weight="700" font-size="14.5" fill="#231f2a" >lista de cores</text><rect x="218" y="110" width="20" height="20" fill="#1f2f5a" stroke="#231f2a" stroke-width="1.6"/><text x="246" y="126" data-pt="índigo" data-en="indigo" text-anchor="start" font-family="inherit" font-weight="500" font-size="15.5" fill="#231f2a" >índigo</text><rect x="218" y="140" width="20" height="20" fill="#f2e4bd" stroke="#231f2a" stroke-width="1.6"/><text x="246" y="156" data-pt="creme" data-en="cream" text-anchor="start" font-family="inherit" font-weight="500" font-size="15.5" fill="#231f2a" >creme</text><rect x="218" y="170" width="20" height="20" fill="#a8402c" stroke="#231f2a" stroke-width="1.6"/><text x="246" y="186" data-pt="vermelho" data-en="red" text-anchor="start" font-family="inherit" font-weight="500" font-size="15.5" fill="#231f2a" >vermelho</text><text x="180" y="268" data-pt="Dois pedidos, uma lista só" data-en="Two orders, a single list" text-anchor="middle" font-family="inherit" font-weight="700" font-size="16.5" fill="#231f2a" >Dois pedidos, uma lista só</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="Leia o código de cima para baixo. O pedido do Rio foi feito com duas cores." data-en="Read the code from top to bottom. The River order was placed with two colors.">Leia o código de cima para baixo. O pedido do Rio foi feito com duas cores.</p><p class="pg-depois" data-pt="Os dois pedidos apontam para a mesma lista. O vermelho entrou nela, e apareceu nos dois." data-en="Both orders point to the same list. Red went into it and showed up in both.">Os dois pedidos apontam para a mesma lista. O vermelho entrou nela, e apareceu nos dois.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 1 de 3" data-en="Step 1 of 3">Etapa 1 de 3</span></span> <span data-pt="Quais cores o pedido do Rio mostra no fim?" data-en="Which colors does the River order show in the end?">Quais cores o pedido do Rio mostra no fim?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Era o esperado. Mas olhe quem mais usa a variável cores depois." data-diz-en="That was the plan. But look at who else uses the colors variable afterwards."><span data-pt="Índigo e creme" data-en="Indigo and cream">Índigo e creme</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Era o esperado. Mas olhe quem mais usa a variável cores depois." data-en="That was the plan. But look at who else uses the colors variable afterwards.">Era o esperado. Mas olhe quem mais usa a variável cores depois.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. O pedido guardou o caminho até a lista, não uma cópia dela." data-diz-en="That’s it. The order kept the path to the list, not a copy of it."><span data-pt="Índigo, creme e vermelho" data-en="Indigo, cream and red">Índigo, creme e vermelho</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. O pedido guardou o caminho até a lista, não uma cópia dela." data-en="That’s it. The order kept the path to the list, not a copy of it.">Isso. O pedido guardou o caminho até a lista, não uma cópia dela.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Compila e roda sem erro. É por isso que esse defeito engana." data-diz-en="It compiles and runs with no error. That is why this bug is sneaky."><span data-pt="Nenhuma: o código não compila" data-en="None: the code does not compile">Nenhuma: o código não compila</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Compila e roda sem erro. É por isso que esse defeito engana." data-en="It compiles and runs with no error. That is why this bug is sneaky.">Compila e roda sem erro. É por isso que esse defeito engana.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="2" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Bancada do ateliê" data-en="Workshop bench">Bancada do ateliê</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/algodao.webp" width="360" height="300" preserveAspectRatio="none"/><path d="M16 66h104l14 17l-14 17h-104z" fill="#1f2f5a"/><circle cx="121" cy="83" r="3.4" fill="#f2e4bd"/><text x="28" y="88" data-pt="Rio" data-en="River" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#fff" >Rio</text><path d="M16 176h104l14 17l-14 17h-104z" fill="#1f2f5a"/><circle cx="121" cy="193" r="3.4" fill="#f2e4bd"/><text x="28" y="198" data-pt="Mangue" data-en="Mangrove" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#fff" >Mangue</text><path d="M134 83C170.0 83 170.0 124 196 124" fill="none" stroke="#a8402c" stroke-width="3.4"/><path d="M206 124l-13 -7v14z" fill="#a8402c"/><path d="M134 193C170.0 193 170.0 156 196 156" fill="none" stroke="#a8402c" stroke-width="3.4"/><path d="M206 156l-13 -7v14z" fill="#a8402c"/><rect x="206" y="78" width="134" height="124" fill="#fffaf0" stroke="#231f2a" stroke-width="2.4"/><text x="218" y="100" data-pt="lista de cores" data-en="color list" text-anchor="start" font-family="inherit" font-weight="700" font-size="14.5" fill="#231f2a" >lista de cores</text><rect x="218" y="110" width="20" height="20" fill="#1f2f5a" stroke="#231f2a" stroke-width="1.6"/><text x="246" y="126" data-pt="índigo" data-en="indigo" text-anchor="start" font-family="inherit" font-weight="500" font-size="15.5" fill="#231f2a" >índigo</text><rect x="218" y="140" width="20" height="20" fill="#f2e4bd" stroke="#231f2a" stroke-width="1.6"/><text x="246" y="156" data-pt="creme" data-en="cream" text-anchor="start" font-family="inherit" font-weight="500" font-size="15.5" fill="#231f2a" >creme</text><rect x="218" y="170" width="20" height="20" fill="#a8402c" stroke="#231f2a" stroke-width="1.6"/><text x="246" y="186" data-pt="vermelho" data-en="red" text-anchor="start" font-family="inherit" font-weight="500" font-size="15.5" fill="#231f2a" >vermelho</text><text x="180" y="268" data-pt="O quadro de objetos" data-en="The object board" text-anchor="middle" font-family="inherit" font-weight="700" font-size="16.5" fill="#231f2a" >O quadro de objetos</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/algodao.webp" width="360" height="300" preserveAspectRatio="none"/><path d="M16 66h104l14 17l-14 17h-104z" fill="#1f2f5a"/><circle cx="121" cy="83" r="3.4" fill="#f2e4bd"/><text x="28" y="88" data-pt="Rio" data-en="River" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#fff" >Rio</text><path d="M16 176h104l14 17l-14 17h-104z" fill="#1f2f5a"/><circle cx="121" cy="193" r="3.4" fill="#f2e4bd"/><text x="28" y="198" data-pt="Mangue" data-en="Mangrove" text-anchor="start" font-family="inherit" font-weight="700" font-size="15" fill="#fff" >Mangue</text><path d="M134 83C170.0 83 170.0 124 196 124" fill="none" stroke="#a8402c" stroke-width="3.4"/><path d="M206 124l-13 -7v14z" fill="#a8402c"/><path d="M134 193C170.0 193 170.0 156 196 156" fill="none" stroke="#a8402c" stroke-width="3.4"/><path d="M206 156l-13 -7v14z" fill="#a8402c"/><rect x="206" y="78" width="134" height="124" fill="#fffaf0" stroke="#231f2a" stroke-width="2.4"/><text x="218" y="100" data-pt="lista de cores" data-en="color list" text-anchor="start" font-family="inherit" font-weight="700" font-size="14.5" fill="#231f2a" >lista de cores</text><rect x="218" y="110" width="20" height="20" fill="#1f2f5a" stroke="#231f2a" stroke-width="1.6"/><text x="246" y="126" data-pt="índigo" data-en="indigo" text-anchor="start" font-family="inherit" font-weight="500" font-size="15.5" fill="#231f2a" >índigo</text><rect x="218" y="140" width="20" height="20" fill="#f2e4bd" stroke="#231f2a" stroke-width="1.6"/><text x="246" y="156" data-pt="creme" data-en="cream" text-anchor="start" font-family="inherit" font-weight="500" font-size="15.5" fill="#231f2a" >creme</text><rect x="218" y="170" width="20" height="20" fill="#a8402c" stroke="#231f2a" stroke-width="1.6"/><text x="246" y="186" data-pt="vermelho" data-en="red" text-anchor="start" font-family="inherit" font-weight="500" font-size="15.5" fill="#231f2a" >vermelho</text><rect x="196" y="190" width="154" height="44" fill="none" stroke="#a8402c" stroke-width="0"/><path d="M210 164h126" stroke="none"/><rect x="211" y="164" width="124" height="32" fill="none" stroke="#a8402c" stroke-width="3" stroke-dasharray="6 4"/><text x="180" y="268" data-pt="A seta é fixa. A lista, não." data-en="The arrow is fixed. The list is not." text-anchor="middle" font-family="inherit" font-weight="700" font-size="16.5" fill="#231f2a" >A seta é fixa. A lista, não.</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="Pedido é um record: depois de criado, seus campos não podem ser trocados. Mesmo assim, mudou." data-en="Order is a record: once created, its fields cannot be replaced. It changed anyway.">Pedido é um record: depois de criado, seus campos não podem ser trocados. Mesmo assim, mudou.</p><p class="pg-depois" data-pt="O campo continua apontando para a mesma lista. Quem mudou foi a lista." data-en="The field still points to the same list. It is the list that changed.">O campo continua apontando para a mesma lista. Quem mudou foi a lista.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 2 de 3" data-en="Step 2 of 3">Etapa 2 de 3</span></span> <span data-pt="Como isso é possível?" data-en="How is that possible?">Como isso é possível?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="O campo não foi trocado: a seta aponta para o mesmo lugar." data-diz-en="The field was not replaced: the arrow points to the same place."><span data-pt="O record trocou o campo sozinho" data-en="The record replaced its own field">O record trocou o campo sozinho</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="O campo não foi trocado: a seta aponta para o mesmo lugar." data-en="The field was not replaced: the arrow points to the same place.">O campo não foi trocado: a seta aponta para o mesmo lugar.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Os campos de um record já são privados. O problema está na lista." data-diz-en="A record’s fields are already private. The problem is in the list."><span data-pt="Faltou escrever private" data-en="Someone forgot to write private">Faltou escrever private</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Os campos de um record já são privados. O problema está na lista." data-en="A record’s fields are already private. The problem is in the list.">Os campos de um record já são privados. O problema está na lista.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. Campo fixo não quer dizer conteúdo fixo." data-diz-en="That’s it. A fixed field does not mean fixed contents."><span data-pt="O campo é fixo, mas a lista para a qual ele aponta pode mudar" data-en="The field is fixed, but the list it points to can change">O campo é fixo, mas a lista para a qual ele aponta pode mudar</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. Campo fixo não quer dizer conteúdo fixo." data-en="That’s it. A fixed field does not mean fixed contents.">Isso. Campo fixo não quer dizer conteúdo fixo.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-rodada" data-rodada="3" hidden>
+          <div class="pg-tela">
+            <p class="pg-aviso"><span data-pt="Bancada do ateliê" data-en="Workshop bench">Bancada do ateliê</span></p>
+            <div class="pg-arte" aria-hidden="true"><div class="pg-antes"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/algodao.webp" width="360" height="300" preserveAspectRatio="none"/><text x="18" y="66" data-pt="record Pedido(" data-en="record Order(" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">record Pedido(</text><text x="18" y="96" data-pt="    String cliente," data-en="    String customer," text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">    String cliente,</text><text x="18" y="126" data-pt="    List&lt;String> cores) {" data-en="    List&lt;String> colors) {" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">    List&lt;String> cores) {</text><text x="18" y="156" data-pt="}" data-en="}" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">}</text><text x="18" y="220" data-pt="Aqui o pedido guarda a lista" data-en="Here the order keeps the list" text-anchor="start" font-family="inherit" font-weight="700" font-size="15.5" fill="#231f2a" >Aqui o pedido guarda a lista</text><text x="18" y="242" data-pt="exatamente como ela chegou." data-en="exactly as it arrived." text-anchor="start" font-family="inherit" font-weight="600" font-size="15.5" fill="#231f2a" >exatamente como ela chegou.</text></svg></div><div class="pg-depois"><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ><image href="img/arte/algodao.webp" width="360" height="300" preserveAspectRatio="none"/><text x="18" y="50" data-pt="record Pedido(" data-en="record Order(" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">record Pedido(</text><text x="18" y="77" data-pt="    String cliente," data-en="    String customer," text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">    String cliente,</text><text x="18" y="104" data-pt="    List&lt;String> cores) {" data-en="    List&lt;String> colors) {" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">    List&lt;String> cores) {</text><text x="18" y="131" data-pt="  Pedido {" data-en="  Order {" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">  Pedido {</text><text x="18" y="158" data-pt="    cores = List.copyOf(cores);" data-en="    colors = List.copyOf(colors);" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="700" font-size="14.2" fill="#231f2a" xml:space="preserve">    cores = List.copyOf(cores);</text><text x="18" y="185" data-pt="  }" data-en="  }" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">  }</text><text x="18" y="212" data-pt="}" data-en="}" text-anchor="start" font-family="JetBrains Mono, monospace" font-weight="500" font-size="14.2" fill="#231f2a" xml:space="preserve">}</text><rect x="16" y="244" width="328" height="38" fill="#24583f"/><text x="180" y="269" data-pt="✓ O teste passou: o Rio não mudou" data-en="✓ Test passed: River did not change" text-anchor="middle" font-family="inherit" font-weight="700" font-size="16" fill="#fff" >✓ O teste passou: o Rio não mudou</text></svg></div></div>
+            <div class="pg-situacao"><p class="pg-antes" data-pt="Falta escolher onde consertar para que isso nunca mais aconteça." data-en="Now choose where to fix it so this never happens again.">Falta escolher onde consertar para que isso nunca mais aconteça.</p><p class="pg-depois" data-pt="Cada pedido guarda a própria cópia, que não aceita alteração. O teste que falhava agora passa." data-en="Each order keeps its own copy, which accepts no changes. The test that used to fail now passes.">Cada pedido guarda a própria cópia, que não aceita alteração. O teste que falhava agora passa.</p></div>
+          </div>
+          <div class="pg-escolha">
+            <h4 tabindex="-1"><span class="pg-conta"><span data-pt="Etapa 3 de 3" data-en="Step 3 of 3">Etapa 3 de 3</span></span> <span data-pt="Qual conserto protege todos os pedidos?" data-en="Which fix protects every order?">Qual conserto protege todos os pedidos?</span></h4>
+            <ul class="pg-ops">
+              <li><button type="button" class="pg-op" data-certa="1" data-diz-pt="Isso. A regra mora no carimbo, e toda estampa já sai protegida." data-diz-en="That’s it. The rule lives in the stamp, so every print comes out protected."><span data-pt="Guardar uma cópia fixa da lista ao criar o pedido" data-en="Keep a fixed copy of the list when the order is created">Guardar uma cópia fixa da lista ao criar o pedido</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Isso. A regra mora no carimbo, e toda estampa já sai protegida." data-en="That’s it. The rule lives in the stamp, so every print comes out protected.">Isso. A regra mora no carimbo, e toda estampa já sai protegida.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Resolve só este caso. No próximo descuido, o defeito volta." data-diz-en="It only solves this case. At the next slip, the bug is back."><span data-pt="Criar uma lista nova antes do pedido do Mangue" data-en="Create a new list before the Mangrove order">Criar uma lista nova antes do pedido do Mangue</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Resolve só este caso. No próximo descuido, o defeito volta." data-en="It only solves this case. At the next slip, the bug is back.">Resolve só este caso. No próximo descuido, o defeito volta.</span></span></button></li>
+              <li><button type="button" class="pg-op" data-certa="0" data-diz-pt="Aviso se esquece. Deixe o código cuidar da regra." data-diz-en="Warnings get forgotten. Let the code enforce the rule."><span data-pt="Avisar a equipe para não mexer na lista" data-en="Tell the team not to touch the list">Avisar a equipe para não mexer na lista</span><span class="pg-marca" hidden><span data-pt="Resposta certa" data-en="Right answer">Resposta certa</span></span><span class="pg-porque" aria-hidden="true" hidden><span data-pt="Aviso se esquece. Deixe o código cuidar da regra." data-en="Warnings get forgotten. Let the code enforce the rule.">Aviso se esquece. Deixe o código cuidar da regra.</span></span></button></li>
+            </ul>
+            <button type="button" class="btn primario" data-segue hidden><span data-pt="Continuar" data-en="Continue">Continuar</span></button>
+          </div>
+        </div>
+        <div class="pg-fim" data-fim hidden>
+            <div class="pg-amigo" aria-hidden="true"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-inspetora.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+            
+            <h4 data-pt="Pedido protegido" data-en="Order protected">Pedido protegido</h4>
+            <p data-pt="Você previu, achou a lista compartilhada e consertou na origem. No jogo, você ainda escreve o teste que prova o conserto." data-en="You predicted, found the shared list and fixed it at the source. In the game, you also write the test that proves the fix.">Você previu, achou a lista compartilhada e consertou na origem. No jogo, você ainda escreve o teste que prova o conserto.</p>
+            <button type="button" class="btn contorno" data-denovo><span data-pt="Jogar de novo" data-en="Play again">Jogar de novo</span></button>
+          </div>
+        <noscript><p>Para jogar aqui, ligue o JavaScript do navegador.</p></noscript>
+      </div>
+      <details class="pg-mais"><summary><span data-pt="Como essa missão funciona no jogo" data-en="How this mission works in the game">Como essa missão funciona no jogo</span></summary>
+          <ol class="demo-linha">
+            <li><h4 data-pt="A situação" data-en="The situation">A situação</h4><p data-pt="A Vila do Rio pediu um pano índigo e creme. Ninguém alterou o pedido, mas a etiqueta saiu com índigo, creme e vermelho. O programa compila e não mostra erro." data-en="River Village ordered an indigo and cream cloth. Nobody changed the order, yet the label came out indigo, cream and red. The program compiles and shows no error.">A Vila do Rio pediu um pano índigo e creme. Ninguém alterou o pedido, mas a etiqueta saiu com índigo, creme e vermelho. O programa compila e não mostra erro.</p></li>
+            <li><h4 data-pt="O que você faz" data-en="What you do">O que você faz</h4><p data-pt="Você prevê o conteúdo dos dois pedidos, abre o quadro de objetos, acha a lista compartilhada, corrige na origem e escreve um teste que falha no código antigo." data-en="You predict what both orders hold, open the object board, find the shared list, fix it at the source and write a test that fails on the old code.">Você prevê o conteúdo dos dois pedidos, abre o quadro de objetos, acha a lista compartilhada, corrige na origem e escreve um teste que falha no código antigo.</p></li>
+            <li class="ok"><h4 data-pt="Como sabe que acertou" data-en="How you know you got it">Como sabe que acertou</h4><p data-pt="O pedido confirmado não muda por nenhum caminho público, o teste passa no código novo e você explica a diferença entre copiar a referência e copiar a lista." data-en="The confirmed order cannot change through any public path, the test passes on the new code and you explain the difference between copying the reference and copying the list.">O pedido confirmado não muda por nenhum caminho público, o teste passa no código novo e você explica a diferença entre copiar a referência e copiar a lista.</p></li>
+            <li><h4 data-pt="E se mudar?" data-en="What if it changes?">E se mudar?</h4><p data-pt="E se o ateliê procurar um motivo idêntico num mapa e não encontrar nada? Copiar listas não ajuda: falta investigar equals e hashCode." data-en="What if the workshop looks up an identical motif in a map and finds nothing? Copying lists won’t help: it is time to look at equals and hashCode.">E se o ateliê procurar um motivo idêntico num mapa e não encontrar nada? Copiar listas não ajuda: falta investigar equals e hashCode.</p></li>
+          </ol>
+      </details>
+    </div>
+  </section>
+
+  <section id="personagens" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V66 Q12 46 24 66 Q36 46 48 66 Q60 46 72 66 Q84 46 96 66 Q108 46 120 66 Q132 46 144 66 Q156 46 168 66 Q180 46 192 66 Q204 46 216 66 Q228 46 240 66 Q252 46 264 66 Q276 46 288 66 Q300 46 312 66 Q324 46 336 66 Q348 46 360 66 Q372 46 384 66 Q396 46 408 66 Q420 46 432 66 Q444 46 456 66 Q468 46 480 66 Q492 46 504 66 Q516 46 528 66 Q540 46 552 66 Q564 46 576 66 Q588 46 600 66 Q612 46 624 66 Q636 46 648 66 Q660 46 672 66 Q684 46 696 66 Q708 46 720 66 Q732 46 744 66 Q756 46 768 66 Q780 46 792 66 Q804 46 816 66 Q828 46 840 66 Q852 46 864 66 Q876 46 888 66 Q900 46 912 66 Q924 46 936 66 Q948 46 960 66 Q972 46 984 66 Q996 46 1008 66 Q1020 46 1032 66 Q1044 46 1056 66 Q1068 46 1080 66 Q1092 46 1104 66 Q1116 46 1128 66 Q1140 46 1152 66 Q1164 46 1176 66 Q1188 46 1200 66 Q1212 46 1224 66 Q1236 46 1248 66 Q1260 46 1272 66 Q1284 46 1296 66 Q1308 46 1320 66 Q1332 46 1344 66 Q1356 46 1368 66 Q1380 46 1392 66 Q1404 46 1416 66 Q1428 46 1440 66 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Personagens" data-en="Characters">Personagens</span></small><span data-pt="Quem trabalha com você no ateliê" data-en="Who works with you in the workshop">Quem trabalha com você no ateliê</span></h2>
+      <div class="palco">
+        <div class="palco-arte" aria-hidden="true"><svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" ></svg></div>
+        <ul class="pers"><li class="revela" style="--c:#8e3526">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-rhino.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3>Rhino</h3><p class="p-papel" data-pt="Guia · rinoceronte⁠-⁠de⁠-⁠java" data-en="Guide · Javan rhinoceros">Guia · rinoceronte⁠-⁠de⁠-⁠java</p><p class="p-desc" data-pt="Grande, calmo e cuidadoso com as mãos dos outros. Carrega os carimbos de cobre e pergunta antes de carimbar." data-en="Big, calm and careful with other people’s hands. He carries the copper stamps and asks before stamping.">Grande, calmo e cuidadoso com as mãos dos outros. Carrega os carimbos de cobre e pergunta antes de carimbar.</p>
+        </li><li class="revela" style="--c:#8e3526">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-inspetora.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3><span data-pt="A inspetora" data-en="The inspector">A inspetora</span></h3><p class="p-papel" data-pt="Compilador · lutung⁠-⁠de⁠-⁠java" data-en="Compiler · Javan lutung">Compilador · lutung⁠-⁠de⁠-⁠java</p><p class="p-desc" data-pt="Olha o pano dos dois lados, contra a luz. Aponta a linha, explica a regra e não deixa passar peça que não encaixa." data-en="She checks both sides of the cloth against the light. She points at the line, explains the rule and lets no mismatched piece through.">Olha o pano dos dois lados, contra a luz. Aponta a linha, explica a regra e não deixa passar peça que não encaixa.</p>
+        </li><li class="revela" style="--c:#8e3526">
+          <div class="p-rosto"><svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" ><image href="img/arte/p-mestra.webp" width="360" height="440" preserveAspectRatio="none"/></svg></div>
+          <h3><span data-pt="A mestra" data-en="The master dyer">A mestra</span></h3><p class="p-papel" data-pt="Mentora · pavão⁠-⁠verde" data-en="Mentor · green peafowl">Mentora · pavão⁠-⁠verde</p><p class="p-desc" data-pt="Tintureira que conhece cada banho pela cor. Quando algo sai errado, faz sempre a mesma pergunta: o que você esperava ver?" data-en="A dyer who knows every bath by its color. When something goes wrong, she always asks the same thing: what did you expect to see?">Tintureira que conhece cada banho pela cor. Quando algo sai errado, faz sempre a mesma pergunta: o que você esperava ver?</p>
+        </li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projeto" class="faixa f1">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V66 Q12 46 24 66 Q36 46 48 66 Q60 46 72 66 Q84 46 96 66 Q108 46 120 66 Q132 46 144 66 Q156 46 168 66 Q180 46 192 66 Q204 46 216 66 Q228 46 240 66 Q252 46 264 66 Q276 46 288 66 Q300 46 312 66 Q324 46 336 66 Q348 46 360 66 Q372 46 384 66 Q396 46 408 66 Q420 46 432 66 Q444 46 456 66 Q468 46 480 66 Q492 46 504 66 Q516 46 528 66 Q540 46 552 66 Q564 46 576 66 Q588 46 600 66 Q612 46 624 66 Q636 46 648 66 Q660 46 672 66 Q684 46 696 66 Q708 46 720 66 Q732 46 744 66 Q756 46 768 66 Q780 46 792 66 Q804 46 816 66 Q828 46 840 66 Q852 46 864 66 Q876 46 888 66 Q900 46 912 66 Q924 46 936 66 Q948 46 960 66 Q972 46 984 66 Q996 46 1008 66 Q1020 46 1032 66 Q1044 46 1056 66 Q1068 46 1080 66 Q1092 46 1104 66 Q1116 46 1128 66 Q1140 46 1152 66 Q1164 46 1176 66 Q1188 46 1200 66 Q1212 46 1224 66 Q1236 46 1248 66 Q1260 46 1272 66 Q1284 46 1296 66 Q1308 46 1320 66 Q1332 46 1344 66 Q1356 46 1368 66 Q1380 46 1392 66 Q1404 46 1416 66 Q1428 46 1440 66 V80Z"/></svg>
+    <div class="wrap final">
+      <div class="revela">
+        <h2><small><span data-pt="Projeto final" data-en="Final project">Projeto final</span></small><span data-pt="A grande encomenda" data-en="The big commission">A grande encomenda</span></h2>
+        <p data-pt="Construir o sistema de um pequeno negócio: um ateliê, uma biblioteca, uma oficina ou outro tema seu. Entram classes e records, regras protegidas, leitura de um arquivo com defeitos, relatório e pelo menos oito testes. No meio do caminho o cliente muda uma regra." data-en="Build the system of a small business: a workshop, a library, a repair shop or a theme of your own. It includes classes and records, protected rules, reading a flawed file, a report and at least eight tests. Halfway through, the customer changes a rule.">Construir o sistema de um pequeno negócio: um ateliê, uma biblioteca, uma oficina ou outro tema seu. Entram classes e records, regras protegidas, leitura de um arquivo com defeitos, relatório e pelo menos oito testes. No meio do caminho o cliente muda uma regra.</p>
+        <ul class="rubrica"><li class="revela" style="--peso:30"><b data-pt="Modelo" data-en="Model">Modelo</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">30%</span><span class="r-ev" data-pt="Classes, encapsulamento e escolha de tipos." data-en="Classes, encapsulation and choice of types.">Classes, encapsulamento e escolha de tipos.</span></li><li class="revela" style="--peso:30"><b data-pt="Funciona" data-en="It works">Funciona</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">30%</span><span class="r-ev" data-pt="Funcionamento, coleções e tratamento de falhas." data-en="Behavior, collections and failure handling.">Funcionamento, coleções e tratamento de falhas.</span></li><li class="revela" style="--peso:25"><b data-pt="Mudança" data-en="Change">Mudança</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">25%</span><span class="r-ev" data-pt="Testes e resposta à mudança de regra." data-en="Tests and response to the rule change.">Testes e resposta à mudança de regra.</span></li><li class="revela" style="--peso:15"><b data-pt="Clareza" data-en="Clarity">Clareza</b><span class="r-barra" aria-hidden="true"><i></i></span><span class="r-peso">15%</span><span class="r-ev" data-pt="Código legível, documentação e defesa das decisões." data-en="Readable code, documentation and defense of decisions.">Código legível, documentação e defesa das decisões.</span></li></ul>
+        <p class="nota" data-pt="Proposta de certificado: missões essenciais dos 14 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre, sem ligação com as certificações da Oracle." data-en="Proposed certificate: the essential missions of all 14 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate, unrelated to Oracle certifications.">Proposta de certificado: missões essenciais dos 14 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre, sem ligação com as certificações da Oracle.</p>
+      </div>
+      <div class="revela mvp">
+        <h2><small><span data-pt="Primeira versão" data-en="First version">Primeira versão</span></small><span data-pt="Por onde o jogo começa" data-en="Where the game starts">Por onde o jogo começa</span></h2>
+        <p data-pt="O primeiro recorte traz os mundos 1 a 5: do primeiro programa ao primeiro carimbo, com compilação de verdade, a mesa da inspetora e o quadro de objetos." data-en="The first slice brings worlds 1 to 5: from the first program to the first stamp, with real compilation, the inspector’s table and the object board.">O primeiro recorte traz os mundos 1 a 5: do primeiro programa ao primeiro carimbo, com compilação de verdade, a mesa da inspetora e o quadro de objetos.</p>
+        <ul class="chips"><li><span data-pt="Pano" data-en="Cloth">Pano</span></li><li><span data-pt="Medida" data-en="Measure">Medida</span></li><li><span data-pt="Padrão" data-en="Pattern">Padrão</span></li><li><span data-pt="Canting" data-en="Canting">Canting</span></li><li><span data-pt="Carimbo" data-en="Stamp">Carimbo</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="principios" class="faixa f0">
+    <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V66 Q12 46 24 66 Q36 46 48 66 Q60 46 72 66 Q84 46 96 66 Q108 46 120 66 Q132 46 144 66 Q156 46 168 66 Q180 46 192 66 Q204 46 216 66 Q228 46 240 66 Q252 46 264 66 Q276 46 288 66 Q300 46 312 66 Q324 46 336 66 Q348 46 360 66 Q372 46 384 66 Q396 46 408 66 Q420 46 432 66 Q444 46 456 66 Q468 46 480 66 Q492 46 504 66 Q516 46 528 66 Q540 46 552 66 Q564 46 576 66 Q588 46 600 66 Q612 46 624 66 Q636 46 648 66 Q660 46 672 66 Q684 46 696 66 Q708 46 720 66 Q732 46 744 66 Q756 46 768 66 Q780 46 792 66 Q804 46 816 66 Q828 46 840 66 Q852 46 864 66 Q876 46 888 66 Q900 46 912 66 Q924 46 936 66 Q948 46 960 66 Q972 46 984 66 Q996 46 1008 66 Q1020 46 1032 66 Q1044 46 1056 66 Q1068 46 1080 66 Q1092 46 1104 66 Q1116 46 1128 66 Q1140 46 1152 66 Q1164 46 1176 66 Q1188 46 1200 66 Q1212 46 1224 66 Q1236 46 1248 66 Q1260 46 1272 66 Q1284 46 1296 66 Q1308 46 1320 66 Q1332 46 1344 66 Q1356 46 1368 66 Q1380 46 1392 66 Q1404 46 1416 66 Q1428 46 1440 66 V80Z"/></svg>
+    <div class="wrap">
+      <h2><small><span data-pt="Princípios" data-en="Principles">Princípios</span></small><span data-pt="Código de verdade, sem susto" data-en="Real code, no scares">Código de verdade, sem susto</span></h2>
+      <ul class="princ"><li class="revela"><span class="pr-n" aria-hidden="true">01</span><b data-pt="Compila de verdade" data-en="It really compiles">Compila de verdade</b><span data-pt="O pano só muda quando o programa roda, nunca por reconhecer palavras no texto. O plano é compilar no próprio navegador." data-en="The cloth only changes when the program runs, never by matching words in your text. The plan is to compile right in the browser.">O pano só muda quando o programa roda, nunca por reconhecer palavras no texto. O plano é compilar no próprio navegador.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">02</span><b data-pt="Erro com tradução" data-en="Errors, translated">Erro com tradução</b><span data-pt="A mensagem original do compilador aparece sempre, com uma explicação simples ao lado." data-en="The compiler’s original message is always shown, with a plain explanation next to it.">A mensagem original do compilador aparece sempre, com uma explicação simples ao lado.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">03</span><b data-pt="Sem vidas e sem prazo" data-en="No lives, no deadlines">Sem vidas e sem prazo</b><span data-pt="Errar faz parte. A dica começa com uma pergunta, e todo exercício pode ser refeito." data-en="Mistakes are part of it. Hints start with a question, and every exercise can be redone.">Errar faz parte. A dica começa com uma pergunta, e todo exercício pode ser refeito.</span></li><li class="revela"><span class="pr-n" aria-hidden="true">04</span><b data-pt="Respeito ao batique" data-en="Respect for batik">Respeito ao batique</b><span data-pt="A técnica indonésia é patrimônio reconhecido pela UNESCO. O jogo dá o crédito e cria motivos próprios, sem copiar os tradicionais." data-en="The Indonesian technique is UNESCO-listed heritage. The game gives credit and creates its own motifs, without copying traditional ones.">A técnica indonésia é patrimônio reconhecido pela UNESCO. O jogo dá o crédito e cria motivos próprios, sem copiar os tradicionais.</span></li></ul>
+      <div class="enquanto">
+        <div><h3 data-pt="Quer começar hoje?" data-en="Want to start today?">Quer começar hoje?</h3><p data-pt="O Coral.py já está no ar e é gratuito: aprenda a programar do zero, com Python." data-en="Coral.py is already live and free: learn to program from scratch, with Python.">O Coral.py já está no ar e é gratuito: aprenda a programar do zero, com Python.</p></div>
+        <a class="btn primario" href="/coral-py/"><span data-pt="Jogar o Coral.py" data-en="Play Coral.py">Jogar o Coral.py</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <svg class="divisor " viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80 V66 Q12 46 24 66 Q36 46 48 66 Q60 46 72 66 Q84 46 96 66 Q108 46 120 66 Q132 46 144 66 Q156 46 168 66 Q180 46 192 66 Q204 46 216 66 Q228 46 240 66 Q252 46 264 66 Q276 46 288 66 Q300 46 312 66 Q324 46 336 66 Q348 46 360 66 Q372 46 384 66 Q396 46 408 66 Q420 46 432 66 Q444 46 456 66 Q468 46 480 66 Q492 46 504 66 Q516 46 528 66 Q540 46 552 66 Q564 46 576 66 Q588 46 600 66 Q612 46 624 66 Q636 46 648 66 Q660 46 672 66 Q684 46 696 66 Q708 46 720 66 Q732 46 744 66 Q756 46 768 66 Q780 46 792 66 Q804 46 816 66 Q828 46 840 66 Q852 46 864 66 Q876 46 888 66 Q900 46 912 66 Q924 46 936 66 Q948 46 960 66 Q972 46 984 66 Q996 46 1008 66 Q1020 46 1032 66 Q1044 46 1056 66 Q1068 46 1080 66 Q1092 46 1104 66 Q1116 46 1128 66 Q1140 46 1152 66 Q1164 46 1176 66 Q1188 46 1200 66 Q1212 46 1224 66 Q1236 46 1248 66 Q1260 46 1272 66 Q1284 46 1296 66 Q1308 46 1320 66 Q1332 46 1344 66 Q1356 46 1368 66 Q1380 46 1392 66 Q1404 46 1416 66 Q1428 46 1440 66 V80Z"/></svg>
+  <div class="wrap rodape-in">
+    <div class="rodape-guia" aria-hidden="true"><svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false" ><image href="img/arte/guia.webp" width="720" height="420" preserveAspectRatio="none"/></svg></div>
+    <div>
+    <p><a class="marca" href="#inicio"><img src="img/favicon.svg" alt="" width="28" height="28"><span>Rhino<b>.class</b></span></a></p>
+    <p data-pt="Rhino.class é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar." data-en="Rhino.class is a proposal for the next batch of Code Fauna, a free and open source collection of games to learn technology. The game is still being designed, with no release date: this syllabus may change.">Rhino.class é uma proposta para a próxima leva da Code Fauna, uma coleção gratuita e open source de jogos para aprender tecnologia. O jogo ainda está em desenho, sem data de lançamento: esta ementa pode mudar.</p>
+    <p class="links"><a href="/code-fauna/"><span data-pt="Todos os jogos da Code Fauna" data-en="All Code Fauna games">Todos os jogos da Code Fauna</span></a><a href="/code-fauna/privacidade/"><span data-pt="Privacidade" data-en="Privacy">Privacidade</span></a><a href="/code-fauna/termos/"><span data-pt="Termos de uso" data-en="Terms of use">Termos de uso</span></a></p>
+    <p class="licenca" data-pt="Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0." data-en="Code under AGPL-3.0, content and art under CC BY-NC-SA 4.0.">Código sob AGPL-3.0, conteúdo e arte sob CC BY-NC-SA 4.0.</p><p class="licenca" data-pt="Java é marca registrada da Oracle. Este é um projeto educacional independente, sem vínculo com a Oracle nem com o Rhino, o motor de JavaScript da Mozilla." data-en="Java is a registered trademark of Oracle. This is an independent educational project, not affiliated with Oracle or with Rhino, Mozilla’s JavaScript engine.">Java é marca registrada da Oracle. Este é um projeto educacional independente, sem vínculo com a Oracle nem com o Rhino, o motor de JavaScript da Mozilla.</p>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js?v=1"></script>
+</body>
+</html>

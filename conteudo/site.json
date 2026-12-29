@@ -1,0 +1,828 @@
+{
+ "slug": "rhino-class",
+ "nome": "Rhino.class",
+ "base": "Rhino",
+ "sufixo": ".class",
+ "slogan": "Stamp it. Dye it. Ship it.",
+ "slogan_par": {
+  "pt": "Carimbe. Tinja. Entregue.",
+  "en": "Stamp it. Dye it. Ship it."
+ },
+ "versao_css": 1,
+ "widget": {
+  "tipo": "terminal",
+  "titulo": {
+   "pt": "",
+   "en": ""
+  },
+  "linhas": []
+ },
+ "situacao": {
+  "pt": "Próxima leva da Code Fauna, ainda sem número",
+  "en": "Next batch of Code Fauna, no number yet"
+ },
+ "esquema": "light",
+ "cores": {
+  "fundo": "#f5ecd7"
+ },
+ "nivel": "Iniciante",
+ "fontes": {
+  "google": "family=Yeseva+One&family=Alegreya+Sans:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600;700"
+ },
+ "capa_txt": "Um jogo para aprender Java, do primeiro programa ao sistema testado.",
+ "seo": {
+  "titulo": {
+   "pt": "Curso de Java grátis, do zero, em forma de jogo · Rhino.class",
+   "en": "Free Java course from scratch, as a game · Rhino.class"
+  },
+  "desc": {
+   "pt": "Ementa de um jogo grátis para aprender Java do zero: 14 mundos de tipos, classes, objetos, coleções, exceções, streams, testes, threads e Spring Boot. Em desenho, em português e inglês.",
+   "en": "Syllabus of a free game to learn Java from scratch: 14 worlds on types, classes, objects, collections, exceptions, streams, tests, threads and Spring Boot. In design, in Portuguese and English."
+  },
+  "ensina": [
+   "Java",
+   "programação orientada a objetos",
+   "coleções e genéricos",
+   "exceções",
+   "streams",
+   "JUnit",
+   "concorrência",
+   "Spring Boot"
+  ]
+ },
+ "hero": {
+  "kicker": {
+   "pt": "Java e orientação a objetos",
+   "en": "Java and object orientation"
+  },
+  "botao": {
+   "pt": "Ver a ementa",
+   "en": "See the syllabus"
+  },
+  "lead": {
+   "pt": "Num ateliê de batique, o mestre guardava todos os pedidos de cabeça e se aposentou. Com o rinoceronte Rhino, você escreve em Java o sistema que faz o ateliê funcionar sem depender da memória de ninguém.",
+   "en": "In a batik workshop, the old master kept every order in his head, and then he retired. With Rhino the rhinoceros, you write in Java the system that keeps the workshop running without relying on anyone’s memory."
+  }
+ },
+ "sobre": {
+  "texto": {
+   "pt": "Rhino.class é um jogo para aprender Java. Começa numa etiqueta impressa na tela e termina num sistema pequeno, testado e organizado, como os que as empresas mantêm.",
+   "en": "Rhino.class is a game to learn Java. It starts with a label printed on the screen and ends with a small, tested, well-organized system, like the ones companies maintain."
+  },
+  "publico": {
+   "pt": "Quem quer começar a programar por Java, estudantes de computação e quem já programa em Python ou JavaScript. Não há pré-requisito: um diagnóstico opcional deixa pular o que você já sabe.",
+   "en": "Anyone who wants to start programming with Java, computing students, and people who already code in Python or JavaScript. No prerequisites: an optional diagnostic lets you skip what you already know."
+  },
+  "lugar": {
+   "pt": "Trilha sugerida: Programação. Prepara para Ant.api (back-end) e Heron.arch (arquitetura), e combina com Gecko.test.",
+   "en": "Suggested track: Programming. It prepares you for Ant.api (back end) and Heron.arch (architecture), and pairs with Gecko.test."
+  }
+ },
+ "jornada": {
+  "titulo": {
+   "pt": "Um pano só, quatro banhos e catorze estampas",
+   "en": "One cloth, four baths and fourteen prints"
+  },
+  "texto": {
+   "pt": "O mesmo sistema do ateliê atravessa os 14 mundos e cresce com você. O pano também: começa cru, só com o risco, e ganha uma cor a cada ato.",
+   "en": "The same workshop system runs through all 14 worlds and grows with you. So does the cloth: it starts raw, with only the outline, and gains a color in each act."
+  },
+  "toque": {
+   "pt": "Toque numa estampa",
+   "en": "Tap a print"
+  }
+ },
+ "atos": [
+  {
+   "nome": {
+    "pt": "Linha",
+    "en": "Line"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Carimbo",
+    "en": "Stamp"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Tinta",
+    "en": "Dye"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Oficina",
+    "en": "Workshop"
+   }
+  }
+ ],
+ "mundos": [
+  {
+   "n": 1,
+   "nome": "Cloth",
+   "nome_pt": "Pano",
+   "ato": 1,
+   "comp": {
+    "pt": "Primeiro programa, variáveis, tipos básicos, texto, entrada e saída",
+    "en": "First program, variables, basic types, text, input and output"
+   },
+   "missao": {
+    "pt": "Imprimir a etiqueta do primeiro pano, com cliente, tecido e metragem.",
+    "en": "Print the label of the first cloth, with customer, fabric and length."
+   },
+   "sabe": {
+    "pt": "Compilar, executar e separar erro de compilação de erro de execução.",
+    "en": "Compile, run and tell a compile error from a runtime error."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "Measure",
+   "nome_pt": "Medida",
+   "ato": 1,
+   "comp": {
+    "pt": "Operadores, divisão inteira, conversão, estouro e dinheiro com BigDecimal",
+    "en": "Operators, integer division, conversion, overflow and money with BigDecimal"
+   },
+   "missao": {
+    "pt": "Descobrir por que a conta do ateliê perde centavos e meio metro de tecido.",
+    "en": "Find out why the workshop’s math loses cents and half a meter of fabric."
+   },
+   "sabe": {
+    "pt": "Escolher e justificar o tipo certo para medida, contagem e dinheiro.",
+    "en": "Choose and justify the right type for measures, counts and money."
+   }
+  },
+  {
+   "n": 3,
+   "nome": "Pattern",
+   "nome_pt": "Padrão",
+   "ato": 1,
+   "comp": {
+    "pt": "Condições, switch, laços, vetores e comparação de textos",
+    "en": "Conditions, switch, loops, arrays and text comparison"
+   },
+   "missao": {
+    "pt": "Gerar a sequência de motivos de uma barra e parar no tamanho certo.",
+    "en": "Generate the sequence of motifs along a border and stop at the right size."
+   },
+   "sabe": {
+    "pt": "Acertar o primeiro e o último item e comparar textos pelo conteúdo.",
+    "en": "Get the first and last item right and compare text by content."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "Canting",
+   "nome_pt": "Canting",
+   "ato": 1,
+   "comp": {
+    "pt": "Métodos, parâmetros, retorno, escopo e sobrecarga",
+    "en": "Methods, parameters, return values, scope and overloading"
+   },
+   "missao": {
+    "pt": "Dividir um programa longo em gestos pequenos. O canting é a caneta de cera do batique.",
+    "en": "Split a long program into small gestures. The canting is the wax pen used in batik."
+   },
+   "sabe": {
+    "pt": "Escrever métodos sem repetição e prever o que eles mudam nos objetos.",
+    "en": "Write methods without repetition and predict what they change in objects."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "Stamp",
+   "nome_pt": "Carimbo",
+   "ato": 2,
+   "comp": {
+    "pt": "Classes, objetos, construtores, this, static, referências e null",
+    "en": "Classes, objects, constructors, this, static, references and null"
+   },
+   "missao": {
+    "pt": "Forjar o carimbo Pedido e estampar vários pedidos independentes.",
+    "en": "Forge the Order stamp and print several independent orders."
+   },
+   "sabe": {
+    "pt": "Distinguir classe, objeto e referência, sem que um pedido vaze para outro.",
+    "en": "Tell class, object and reference apart, with no order leaking into another."
+   }
+  },
+  {
+   "n": 6,
+   "nome": "Wax",
+   "nome_pt": "Cera",
+   "ato": 2,
+   "comp": {
+    "pt": "Encapsulamento, imutabilidade, records, equals e hashCode, pacotes",
+    "en": "Encapsulation, immutability, records, equals and hashCode, packages"
+   },
+   "missao": {
+    "pt": "Impedir que um pedido aceite metragem negativa ou mude depois de confirmado.",
+    "en": "Keep an order from accepting a negative length or changing after it is confirmed."
+   },
+   "sabe": {
+    "pt": "Tornar o estado inválido impossível e copiar o que precisa ser protegido.",
+    "en": "Make invalid state impossible and copy what needs protection."
+   }
+  },
+  {
+   "n": 7,
+   "nome": "Family",
+   "nome_pt": "Família",
+   "ato": 2,
+   "comp": {
+    "pt": "Interfaces, polimorfismo, herança, composição e tipos selados",
+    "en": "Interfaces, polymorphism, inheritance, composition and sealed types"
+   },
+   "missao": {
+    "pt": "Atender tecidos diferentes sem espalhar condições pelo sistema.",
+    "en": "Handle different fabrics without scattering conditions across the system."
+   },
+   "sabe": {
+    "pt": "Acrescentar um tipo novo mexendo em um lugar só.",
+    "en": "Add a new type by changing a single place."
+   }
+  },
+  {
+   "n": 8,
+   "nome": "Baskets",
+   "nome_pt": "Cestos",
+   "ato": 3,
+   "comp": {
+    "pt": "Listas, conjuntos, mapas, genéricos e ordenação",
+    "en": "Lists, sets, maps, generics and sorting"
+   },
+   "missao": {
+    "pt": "Organizar pedidos, estoque de cores e clientes sem repetição.",
+    "en": "Organize orders, color stock and customers without duplicates."
+   },
+   "sabe": {
+    "pt": "Escolher a coleção pela operação que você precisa fazer.",
+    "en": "Pick the collection by the operation you need."
+   }
+  },
+  {
+   "n": 9,
+   "nome": "Monsoon",
+   "nome_pt": "Monção",
+   "ato": 3,
+   "comp": {
+    "pt": "Exceções, rastro de execução, arquivos, recursos e Optional",
+    "en": "Exceptions, stack traces, files, resources and Optional"
+   },
+   "missao": {
+    "pt": "Ler uma lista de pedidos molhada pela chuva, com linhas incompletas.",
+    "en": "Read an order list soaked by the rain, with incomplete lines."
+   },
+   "sabe": {
+    "pt": "Aproveitar as linhas boas e relatar as ruins, sem esconder falha.",
+    "en": "Keep the good lines and report the bad ones, hiding no failure."
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Baths",
+   "nome_pt": "Banhos",
+   "ato": 3,
+   "comp": {
+    "pt": "Lambdas, streams, agrupamento e datas com java.time",
+    "en": "Lambdas, streams, grouping and dates with java.time"
+   },
+   "missao": {
+    "pt": "Montar o relatório da semana com filtros, transformações e somas.",
+    "en": "Build the weekly report with filters, transformations and sums."
+   },
+   "sabe": {
+    "pt": "Escrever uma transformação legível e saber quando o laço comum é melhor.",
+    "en": "Write a readable pipeline and know when a plain loop is better."
+   }
+  },
+  {
+   "n": 11,
+   "nome": "Proof",
+   "nome_pt": "Prova",
+   "ato": 3,
+   "comp": {
+    "pt": "Testes com JUnit, depuração, Maven e Gradle, código antigo",
+    "en": "JUnit tests, debugging, Maven and Gradle, legacy code"
+   },
+   "missao": {
+    "pt": "Assumir um módulo em Java 8, protegê-lo com testes e modernizar um trecho.",
+    "en": "Take over a Java 8 module, protect it with tests and modernize one part."
+   },
+   "sabe": {
+    "pt": "Mudar código dos outros e provar que ele continua funcionando.",
+    "en": "Change other people’s code and prove it still works."
+   }
+  },
+  {
+   "n": 12,
+   "nome": "Many Hands",
+   "nome_pt": "Muitas mãos",
+   "ato": 4,
+   "comp": {
+    "pt": "Threads, executores, threads virtuais, corrida e travas",
+    "en": "Threads, executors, virtual threads, races and locks"
+   },
+   "missao": {
+    "pt": "Descobrir por que dois ajudantes gastaram a mesma lata de tinta.",
+    "en": "Find out why two helpers used up the same can of dye."
+   },
+   "sabe": {
+    "pt": "Explicar uma condição de corrida e corrigi-la sem depender da sorte.",
+    "en": "Explain a race condition and fix it without relying on luck."
+   }
+  },
+  {
+   "n": 13,
+   "nome": "Counter",
+   "nome_pt": "Balcão",
+   "ato": 4,
+   "comp": {
+    "pt": "JDBC, noção de JPA e Spring Boot: rotas, serviços e validação",
+    "en": "JDBC, a taste of JPA and Spring Boot: routes, services and validation"
+   },
+   "missao": {
+    "pt": "Abrir o balcão do ateliê para receber pedidos pela rede, em ambiente simulado.",
+    "en": "Open the workshop counter to take orders over the network, in a simulated environment."
+   },
+   "sabe": {
+    "pt": "Explicar o caminho do pedido, da entrada até o banco de dados.",
+    "en": "Explain an order’s path from the entrance to the database."
+   }
+  },
+  {
+   "n": 14,
+   "nome": "Exhibition",
+   "nome_pt": "Exposição",
+   "ato": 4,
+   "comp": {
+    "pt": "Projeto final: um sistema em Java, do modelo à entrega",
+    "en": "Final project: a Java system, from model to delivery"
+   },
+   "missao": {
+    "pt": "Entregar o sistema de uma encomenda e atender uma mudança de última hora.",
+    "en": "Deliver the system for a commission and handle a last-minute change."
+   },
+   "sabe": {
+    "pt": "Entregar código testado, documentado e defendido por você.",
+    "en": "Deliver code that is tested, documented and defended by you."
+   }
+  }
+ ],
+ "ciclo": [
+  {
+   "nome": {
+    "pt": "Ler",
+    "en": "Read"
+   },
+   "desc": {
+    "pt": "O pedido do cliente e o estado do sistema.",
+    "en": "The customer’s order and the state of the system."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Prever",
+    "en": "Predict"
+   },
+   "desc": {
+    "pt": "O que o programa fará, e se ele compila.",
+    "en": "What the program will do, and whether it compiles."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Escrever",
+    "en": "Write"
+   },
+   "desc": {
+    "pt": "Uma parte pequena do código de cada vez.",
+    "en": "One small piece of code at a time."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Executar",
+    "en": "Run"
+   },
+   "desc": {
+    "pt": "Compilar, ler a mensagem e achar a causa.",
+    "en": "Compile, read the message and find the cause."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Provar",
+    "en": "Prove"
+   },
+   "desc": {
+    "pt": "Testar, explicar e resolver um caso diferente.",
+    "en": "Test, explain and solve a different case."
+   }
+  }
+ ],
+ "missao_demo": {
+  "titulo": {
+   "pt": "O pedido que mudou sozinho",
+   "en": "The order that changed by itself"
+  },
+  "cena": {
+   "pt": "A Vila do Rio pediu um pano índigo e creme. Ninguém alterou o pedido, mas a etiqueta saiu com índigo, creme e vermelho. O programa compila e não mostra erro.",
+   "en": "River Village ordered an indigo and cream cloth. Nobody changed the order, yet the label came out indigo, cream and red. The program compiles and shows no error."
+  },
+  "acao": {
+   "pt": "Você prevê o conteúdo dos dois pedidos, abre o quadro de objetos, acha a lista compartilhada, corrige na origem e escreve um teste que falha no código antigo.",
+   "en": "You predict what both orders hold, open the object board, find the shared list, fix it at the source and write a test that fails on the old code."
+  },
+  "criterio": {
+   "pt": "O pedido confirmado não muda por nenhum caminho público, o teste passa no código novo e você explica a diferença entre copiar a referência e copiar a lista.",
+   "en": "The confirmed order cannot change through any public path, the test passes on the new code and you explain the difference between copying the reference and copying the list."
+  },
+  "transferencia": {
+   "pt": "E se o ateliê procurar um motivo idêntico num mapa e não encontrar nada? Copiar listas não ajuda: falta investigar equals e hashCode.",
+   "en": "What if the workshop looks up an identical motif in a map and finds nothing? Copying lists won’t help: it is time to look at equals and hashCode."
+  }
+ },
+ "personagens_titulo": {
+  "pt": "Quem trabalha com você no ateliê",
+  "en": "Who works with you in the workshop"
+ },
+ "personagens": [
+  {
+   "nome": "Rhino",
+   "arte": "p-rhino",
+   "cor": "#8e3526",
+   "papel": {
+    "pt": "Guia · rinoceronte-de-java",
+    "en": "Guide · Javan rhinoceros"
+   },
+   "desc": {
+    "pt": "Grande, calmo e cuidadoso com as mãos dos outros. Carrega os carimbos de cobre e pergunta antes de carimbar.",
+    "en": "Big, calm and careful with other people’s hands. He carries the copper stamps and asks before stamping."
+   }
+  },
+  {
+   "nome": {
+    "pt": "A inspetora",
+    "en": "The inspector"
+   },
+   "arte": "p-inspetora",
+   "cor": "#8e3526",
+   "papel": {
+    "pt": "Compilador · lutung-de-java",
+    "en": "Compiler · Javan lutung"
+   },
+   "desc": {
+    "pt": "Olha o pano dos dois lados, contra a luz. Aponta a linha, explica a regra e não deixa passar peça que não encaixa.",
+    "en": "She checks both sides of the cloth against the light. She points at the line, explains the rule and lets no mismatched piece through."
+   }
+  },
+  {
+   "nome": {
+    "pt": "A mestra",
+    "en": "The master dyer"
+   },
+   "arte": "p-mestra",
+   "cor": "#8e3526",
+   "papel": {
+    "pt": "Mentora · pavão-verde",
+    "en": "Mentor · green peafowl"
+   },
+   "desc": {
+    "pt": "Tintureira que conhece cada banho pela cor. Quando algo sai errado, faz sempre a mesma pergunta: o que você esperava ver?",
+    "en": "A dyer who knows every bath by its color. When something goes wrong, she always asks the same thing: what did you expect to see?"
+   }
+  }
+ ],
+ "projeto": {
+  "titulo": {
+   "pt": "A grande encomenda",
+   "en": "The big commission"
+  },
+  "texto": {
+   "pt": "Construir o sistema de um pequeno negócio: um ateliê, uma biblioteca, uma oficina ou outro tema seu. Entram classes e records, regras protegidas, leitura de um arquivo com defeitos, relatório e pelo menos oito testes. No meio do caminho o cliente muda uma regra.",
+   "en": "Build the system of a small business: a workshop, a library, a repair shop or a theme of your own. It includes classes and records, protected rules, reading a flawed file, a report and at least eight tests. Halfway through, the customer changes a rule."
+  }
+ },
+ "rubrica": [
+  {
+   "nome": {
+    "pt": "Modelo",
+    "en": "Model"
+   },
+   "ev": {
+    "pt": "Classes, encapsulamento e escolha de tipos.",
+    "en": "Classes, encapsulation and choice of types."
+   },
+   "peso": 30
+  },
+  {
+   "nome": {
+    "pt": "Funciona",
+    "en": "It works"
+   },
+   "ev": {
+    "pt": "Funcionamento, coleções e tratamento de falhas.",
+    "en": "Behavior, collections and failure handling."
+   },
+   "peso": 30
+  },
+  {
+   "nome": {
+    "pt": "Mudança",
+    "en": "Change"
+   },
+   "ev": {
+    "pt": "Testes e resposta à mudança de regra.",
+    "en": "Tests and response to the rule change."
+   },
+   "peso": 25
+  },
+  {
+   "nome": {
+    "pt": "Clareza",
+    "en": "Clarity"
+   },
+   "ev": {
+    "pt": "Código legível, documentação e defesa das decisões.",
+    "en": "Readable code, documentation and defense of decisions."
+   },
+   "peso": 15
+  }
+ ],
+ "rubrica_nota": {
+  "pt": "Proposta de certificado: missões essenciais dos 14 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre, sem ligação com as certificações da Oracle.",
+  "en": "Proposed certificate: the essential missions of all 14 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate, unrelated to Oracle certifications."
+ },
+ "principios_titulo": {
+  "pt": "Código de verdade, sem susto",
+  "en": "Real code, no scares"
+ },
+ "principios": [
+  {
+   "t": {
+    "pt": "Compila de verdade",
+    "en": "It really compiles"
+   },
+   "d": {
+    "pt": "O pano só muda quando o programa roda, nunca por reconhecer palavras no texto. O plano é compilar no próprio navegador.",
+    "en": "The cloth only changes when the program runs, never by matching words in your text. The plan is to compile right in the browser."
+   }
+  },
+  {
+   "t": {
+    "pt": "Erro com tradução",
+    "en": "Errors, translated"
+   },
+   "d": {
+    "pt": "A mensagem original do compilador aparece sempre, com uma explicação simples ao lado.",
+    "en": "The compiler’s original message is always shown, with a plain explanation next to it."
+   }
+  },
+  {
+   "t": {
+    "pt": "Sem vidas e sem prazo",
+    "en": "No lives, no deadlines"
+   },
+   "d": {
+    "pt": "Errar faz parte. A dica começa com uma pergunta, e todo exercício pode ser refeito.",
+    "en": "Mistakes are part of it. Hints start with a question, and every exercise can be redone."
+   }
+  },
+  {
+   "t": {
+    "pt": "Respeito ao batique",
+    "en": "Respect for batik"
+   },
+   "d": {
+    "pt": "A técnica indonésia é patrimônio reconhecido pela UNESCO. O jogo dá o crédito e cria motivos próprios, sem copiar os tradicionais.",
+    "en": "The Indonesian technique is UNESCO-listed heritage. The game gives credit and creates its own motifs, without copying traditional ones."
+   }
+  }
+ ],
+ "enquanto": {
+  "slug": "coral-py",
+  "nome": "Coral.py",
+  "texto": {
+   "pt": "O Coral.py já está no ar e é gratuito: aprenda a programar do zero, com Python.",
+   "en": "Coral.py is already live and free: learn to program from scratch, with Python."
+  }
+ },
+ "aviso_rodape": {
+  "pt": "Java é marca registrada da Oracle. Este é um projeto educacional independente, sem vínculo com a Oracle nem com o Rhino, o motor de JavaScript da Mozilla.",
+  "en": "Java is a registered trademark of Oracle. This is an independent educational project, not affiliated with Oracle or with Rhino, Mozilla’s JavaScript engine."
+ },
+ "pergunta": {
+  "tipo": "rodadas",
+  "rodadas": [
+   {
+    "arte": "leitura-1",
+    "arte_fim": "leitura-1b",
+    "situacao": {
+     "pt": "Leia o código de cima para baixo. O pedido do Rio foi feito com duas cores.",
+     "en": "Read the code from top to bottom. The River order was placed with two colors."
+    },
+    "situacao_fim": {
+     "pt": "Os dois pedidos apontam para a mesma lista. O vermelho entrou nela, e apareceu nos dois.",
+     "en": "Both orders point to the same list. Red went into it and showed up in both."
+    },
+    "pergunta": {
+     "pt": "Quais cores o pedido do Rio mostra no fim?",
+     "en": "Which colors does the River order show in the end?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Índigo e creme",
+       "en": "Indigo and cream"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Era o esperado. Mas olhe quem mais usa a variável cores depois.",
+       "en": "That was the plan. But look at who else uses the colors variable afterwards."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Índigo, creme e vermelho",
+       "en": "Indigo, cream and red"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. O pedido guardou o caminho até a lista, não uma cópia dela.",
+       "en": "That’s it. The order kept the path to the list, not a copy of it."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nenhuma: o código não compila",
+       "en": "None: the code does not compile"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Compila e roda sem erro. É por isso que esse defeito engana.",
+       "en": "It compiles and runs with no error. That is why this bug is sneaky."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-2",
+    "arte_fim": "leitura-2b",
+    "situacao": {
+     "pt": "Pedido é um record: depois de criado, seus campos não podem ser trocados. Mesmo assim, mudou.",
+     "en": "Order is a record: once created, its fields cannot be replaced. It changed anyway."
+    },
+    "situacao_fim": {
+     "pt": "O campo continua apontando para a mesma lista. Quem mudou foi a lista.",
+     "en": "The field still points to the same list. It is the list that changed."
+    },
+    "pergunta": {
+     "pt": "Como isso é possível?",
+     "en": "How is that possible?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O record trocou o campo sozinho",
+       "en": "The record replaced its own field"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "O campo não foi trocado: a seta aponta para o mesmo lugar.",
+       "en": "The field was not replaced: the arrow points to the same place."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Faltou escrever private",
+       "en": "Someone forgot to write private"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Os campos de um record já são privados. O problema está na lista.",
+       "en": "A record’s fields are already private. The problem is in the list."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O campo é fixo, mas a lista para a qual ele aponta pode mudar",
+       "en": "The field is fixed, but the list it points to can change"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Campo fixo não quer dizer conteúdo fixo.",
+       "en": "That’s it. A fixed field does not mean fixed contents."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-3",
+    "arte_fim": "leitura-3b",
+    "situacao": {
+     "pt": "Falta escolher onde consertar para que isso nunca mais aconteça.",
+     "en": "Now choose where to fix it so this never happens again."
+    },
+    "situacao_fim": {
+     "pt": "Cada pedido guarda a própria cópia, que não aceita alteração. O teste que falhava agora passa.",
+     "en": "Each order keeps its own copy, which accepts no changes. The test that used to fail now passes."
+    },
+    "pergunta": {
+     "pt": "Qual conserto protege todos os pedidos?",
+     "en": "Which fix protects every order?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Guardar uma cópia fixa da lista ao criar o pedido",
+       "en": "Keep a fixed copy of the list when the order is created"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. A regra mora no carimbo, e toda estampa já sai protegida.",
+       "en": "That’s it. The rule lives in the stamp, so every print comes out protected."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Criar uma lista nova antes do pedido do Mangue",
+       "en": "Create a new list before the Mangrove order"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Resolve só este caso. No próximo descuido, o defeito volta.",
+       "en": "It only solves this case. At the next slip, the bug is back."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Avisar a equipe para não mexer na lista",
+       "en": "Tell the team not to touch the list"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Aviso se esquece. Deixe o código cuidar da regra.",
+       "en": "Warnings get forgotten. Let the code enforce the rule."
+      }
+     }
+    ]
+   }
+  ],
+  "amigo": "p-inspetora",
+  "nome_rodada": {
+   "pt": "Etapa",
+   "en": "Step"
+  },
+  "aviso": {
+   "pt": "Bancada do ateliê",
+   "en": "Workshop bench"
+  },
+  "convite": {
+   "pt": "A Vila do Rio pediu um pano índigo e creme. A etiqueta saiu com vermelho, e ninguém mexeu no pedido. Descubra o que houve.",
+   "en": "River Village ordered an indigo and cream cloth. The label came out with red in it, and nobody touched the order. Find out what happened."
+  },
+  "comeco": {
+   "pt": "Antes de rodar, diga o que você espera ver.",
+   "en": "Before running it, say what you expect to see."
+  },
+  "certo": {
+   "pt": "Boa! Olhe a bancada.",
+   "en": "Nice! Look at the bench."
+  },
+  "acabou": {
+   "pt": "Pronto: nenhum pedido muda sozinho.",
+   "en": "Done: no order changes by itself."
+  },
+  "errado": {
+   "pt": "Ainda não. Leia o motivo e tente outra.",
+   "en": "Not yet. Read why and try another."
+  },
+  "fim": {
+   "titulo": {
+    "pt": "Pedido protegido",
+    "en": "Order protected"
+   },
+   "texto": {
+    "pt": "Você previu, achou a lista compartilhada e consertou na origem. No jogo, você ainda escreve o teste que prova o conserto.",
+    "en": "You predicted, found the shared list and fixed it at the source. In the game, you also write the test that proves the fix."
+   }
+  }
+ },
+ "mvp": {
+  "texto": {
+   "pt": "O primeiro recorte traz os mundos 1 a 5: do primeiro programa ao primeiro carimbo, com compilação de verdade, a mesa da inspetora e o quadro de objetos.",
+   "en": "The first slice brings worlds 1 to 5: from the first program to the first stamp, with real compilation, the inspector’s table and the object board."
+  },
+  "mundos": [
+   "Cloth",
+   "Measure",
+   "Pattern",
+   "Canting",
+   "Stamp"
+  ]
+ }
+}
